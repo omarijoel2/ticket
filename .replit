@@ -38,3 +38,8 @@ externalPort = 80
 deploymentTarget = "autoscale"
 run = ["bash", "-c", "php artisan migrate --force && php artisan queue:work --tries=3 --timeout=60 & php artisan serve --host=0.0.0.0 --port=5000"]
 build = ["bash", "-c", "composer install --no-dev --optimize-autoloader && npm install && npm run build && php artisan config:cache && php artisan route:cache && php artisan view:cache"]
+
+[userenv]
+
+[userenv.development]
+APP_URL = "https://725730bb-1090-4e6b-9b5b-c0074f174ea9-00-1s6cf3cg30uxo.kirk.replit.dev"
