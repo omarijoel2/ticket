@@ -1,0 +1,2498 @@
+  2026-06-17 14:41:07 App\Jobs\incoming .............................. RUNNING
+  2026-06-17 14:41:07 App\Jobs\incoming ......................... 54.31ms DONE
+  2026-06-17 14:41:07 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-17 14:41:10 App\Jobs\STKRequest ............................ 3s DONE
+  2026-06-17 14:41:22 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-17 14:41:22 App\Jobs\SafResponse ...................... 69.54ms DONE
+  2026-06-17 14:41:22 App\Jobs\incoming .............................. RUNNING
+  2026-06-17 14:41:22 App\Jobs\incoming ........................ 134.23ms DONE
+  2026-06-17 14:41:22 App\Jobs\OutgoingMessage ....................... RUNNING
+  2026-06-17 14:41:22 App\Jobs\OutgoingMessage ................. 334.91ms DONE
+  2026-06-17 14:42:22 App\Jobs\incoming .............................. RUNNING
+  2026-06-17 14:42:22 App\Jobs\incoming ......................... 75.69ms DONE
+  2026-06-17 14:42:22 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-17 14:42:23 App\Jobs\STKRequest ...................... 935.00ms DONE
+  2026-06-17 14:42:46 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-17 14:42:46 App\Jobs\SafResponse ...................... 17.81ms DONE
+  2026-06-17 14:59:19 App\Jobs\incoming .............................. RUNNING
+  2026-06-17 14:59:19 App\Jobs\incoming ......................... 37.81ms DONE
+  2026-06-17 14:59:19 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-17 14:59:20 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-17 14:59:41 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-17 14:59:41 App\Jobs\SafResponse ...................... 37.27ms DONE
+  2026-06-17 14:59:41 App\Jobs\incoming .............................. RUNNING
+  2026-06-17 14:59:42 App\Jobs\incoming ......................... 57.74ms DONE
+  2026-06-17 14:59:42 App\Jobs\OutgoingMessage ....................... RUNNING
+  2026-06-17 14:59:42 App\Jobs\OutgoingMessage ................. 266.88ms DONE
+  2026-06-17 16:46:09 App\Jobs\incoming .............................. RUNNING
+  2026-06-17 16:46:09 App\Jobs\incoming ......................... 23.12ms DONE
+  2026-06-17 16:46:09 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-17 16:46:12 App\Jobs\STKRequest ............................ 3s DONE
+  2026-06-17 16:46:16 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-17 16:46:17 App\Jobs\SafResponse ...................... 45.32ms DONE
+  2026-06-17 16:46:24 App\Jobs\incoming .............................. RUNNING
+  2026-06-17 16:46:24 App\Jobs\incoming ......................... 23.95ms DONE
+  2026-06-17 16:46:24 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-17 16:46:26 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-17 16:46:33 App\Jobs\incoming .............................. RUNNING
+  2026-06-17 16:46:34 App\Jobs\incoming ......................... 51.39ms DONE
+  2026-06-17 16:46:34 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-17 16:46:35 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-17 16:46:40 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-17 16:46:40 App\Jobs\SafResponse ...................... 70.72ms DONE
+  2026-06-17 16:46:47 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-17 16:46:47 App\Jobs\SafResponse ...................... 43.56ms DONE
+  2026-06-17 16:47:02 App\Jobs\incoming .............................. RUNNING
+  2026-06-17 16:47:02 App\Jobs\incoming ......................... 73.51ms DONE
+  2026-06-17 16:47:02 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-17 16:47:03 App\Jobs\STKRequest ...................... 895.01ms DONE
+  2026-06-17 16:47:07 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-17 16:47:07 App\Jobs\SafResponse ...................... 17.41ms DONE
+  2026-06-17 16:50:08 App\Jobs\incoming .............................. RUNNING
+  2026-06-17 16:50:08 App\Jobs\incoming ......................... 80.67ms DONE
+  2026-06-17 16:50:08 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-17 16:50:09 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-17 16:50:21 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-17 16:50:21 App\Jobs\SafResponse ...................... 23.54ms DONE
+  2026-06-17 16:57:10 App\Jobs\incoming .............................. RUNNING
+  2026-06-17 16:57:10 App\Jobs\incoming ......................... 23.27ms DONE
+  2026-06-17 16:57:10 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-17 16:57:12 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-17 16:57:15 App\Jobs\incoming .............................. RUNNING
+  2026-06-17 16:57:15 App\Jobs\incoming ......................... 33.92ms DONE
+  2026-06-17 16:57:15 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-17 16:57:16 App\Jobs\STKRequest ...................... 882.23ms DONE
+  2026-06-17 16:57:19 App\Jobs\incoming .............................. RUNNING
+  2026-06-17 16:57:19 App\Jobs\incoming ......................... 91.59ms DONE
+  2026-06-17 16:57:19 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-17 16:57:20 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-17 16:57:22 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-17 16:57:22 App\Jobs\SafResponse ...................... 27.03ms DONE
+  2026-06-17 16:57:25 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-17 16:57:25 App\Jobs\SafResponse ...................... 35.56ms DONE
+  2026-06-17 16:57:26 App\Jobs\incoming .............................. RUNNING
+  2026-06-17 16:57:26 App\Jobs\incoming ......................... 44.84ms DONE
+  2026-06-17 16:57:26 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-17 16:57:27 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-17 16:57:43 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-17 16:57:43 App\Jobs\SafResponse ...................... 12.19ms DONE
+  2026-06-17 16:57:55 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-17 16:57:55 App\Jobs\SafResponse ...................... 52.35ms DONE
+  2026-06-17 16:58:52 App\Jobs\incoming .............................. RUNNING
+  2026-06-17 16:58:52 App\Jobs\incoming ......................... 41.21ms DONE
+  2026-06-17 16:58:52 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-17 16:58:53 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-17 16:59:20 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-17 16:59:20 App\Jobs\SafResponse ...................... 18.41ms DONE
+  2026-06-17 16:59:38 App\Jobs\incoming .............................. RUNNING
+  2026-06-17 16:59:38 App\Jobs\incoming ......................... 44.12ms DONE
+  2026-06-17 16:59:38 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-17 16:59:40 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-17 16:59:47 App\Jobs\incoming .............................. RUNNING
+  2026-06-17 16:59:47 App\Jobs\incoming ......................... 25.81ms DONE
+  2026-06-17 16:59:47 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-17 16:59:49 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-17 17:00:02 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-17 17:00:02 App\Jobs\SafResponse ...................... 58.68ms DONE
+  2026-06-17 17:00:09 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-17 17:00:09 App\Jobs\SafResponse ..................... 648.32ms DONE
+  2026-06-17 17:00:47 App\Jobs\incoming .............................. RUNNING
+  2026-06-17 17:00:47 App\Jobs\incoming ......................... 36.11ms DONE
+  2026-06-17 17:00:47 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-17 17:00:53 App\Jobs\STKRequest ............................ 6s DONE
+  2026-06-17 17:01:22 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-17 17:01:22 App\Jobs\SafResponse ...................... 34.87ms DONE
+  2026-06-17 17:02:52 App\Jobs\incoming .............................. RUNNING
+  2026-06-17 17:02:52 App\Jobs\incoming ........................ 204.35ms DONE
+  2026-06-17 17:02:52 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-17 17:02:54 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-17 17:03:20 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-17 17:03:20 App\Jobs\SafResponse ...................... 41.93ms DONE
+  2026-06-17 17:03:20 App\Jobs\incoming .............................. RUNNING
+  2026-06-17 17:03:20 App\Jobs\incoming ......................... 83.56ms DONE
+  2026-06-17 17:03:20 App\Jobs\OutgoingMessage ....................... RUNNING
+  2026-06-17 17:03:20 App\Jobs\OutgoingMessage ................. 260.39ms DONE
+  2026-06-17 17:07:22 App\Jobs\incoming .............................. RUNNING
+  2026-06-17 17:07:22 App\Jobs\incoming ......................... 31.41ms DONE
+  2026-06-17 17:07:22 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-17 17:07:25 App\Jobs\STKRequest ............................ 2s DONE
+  2026-06-17 17:07:39 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-17 17:07:39 App\Jobs\SafResponse ...................... 42.24ms DONE
+  2026-06-17 17:49:04 App\Jobs\incoming .............................. RUNNING
+  2026-06-17 17:49:04 App\Jobs\incoming ......................... 17.84ms DONE
+  2026-06-17 17:49:04 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-17 17:49:07 App\Jobs\STKRequest ............................ 2s DONE
+  2026-06-17 17:49:21 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-17 17:49:21 App\Jobs\SafResponse ...................... 16.36ms DONE
+  2026-06-17 17:51:04 App\Jobs\incoming .............................. RUNNING
+  2026-06-17 17:51:04 App\Jobs\incoming ......................... 29.75ms DONE
+  2026-06-17 17:51:04 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-17 17:51:05 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-17 17:51:09 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-17 17:51:09 App\Jobs\SafResponse ...................... 15.94ms DONE
+  2026-06-17 18:55:52 App\Jobs\incoming .............................. RUNNING
+  2026-06-17 18:55:52 App\Jobs\incoming ......................... 23.08ms DONE
+  2026-06-17 18:55:52 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-17 18:55:54 App\Jobs\STKRequest ............................ 2s DONE
+  2026-06-17 18:56:06 App\Jobs\incoming .............................. RUNNING
+  2026-06-17 18:56:07 App\Jobs\incoming ........................ 159.98ms DONE
+  2026-06-17 18:56:07 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-17 18:56:08 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-17 18:56:11 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-17 18:56:11 App\Jobs\SafResponse ...................... 31.43ms DONE
+  2026-06-17 18:56:23 App\Jobs\incoming .............................. RUNNING
+  2026-06-17 18:56:23 App\Jobs\incoming ......................... 24.43ms DONE
+  2026-06-17 18:56:23 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-17 18:56:25 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-17 18:56:29 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-17 18:56:29 App\Jobs\SafResponse ...................... 15.40ms DONE
+  2026-06-17 18:56:38 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-17 18:56:38 App\Jobs\SafResponse ...................... 38.53ms DONE
+  2026-06-17 18:57:13 App\Jobs\incoming .............................. RUNNING
+  2026-06-17 18:57:13 App\Jobs\incoming ......................... 83.02ms DONE
+  2026-06-17 18:57:13 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-17 18:57:15 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-17 18:57:17 App\Jobs\incoming .............................. RUNNING
+  2026-06-17 18:57:17 App\Jobs\incoming ......................... 47.75ms DONE
+  2026-06-17 18:57:17 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-17 18:57:19 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-17 18:57:28 App\Jobs\incoming .............................. RUNNING
+  2026-06-17 18:57:28 App\Jobs\incoming ......................... 74.47ms DONE
+  2026-06-17 18:57:28 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-17 18:57:29 App\Jobs\STKRequest ...................... 892.51ms DONE
+  2026-06-17 18:57:32 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-17 18:57:32 App\Jobs\SafResponse ...................... 52.86ms DONE
+  2026-06-17 18:57:39 App\Jobs\incoming .............................. RUNNING
+  2026-06-17 18:57:39 App\Jobs\incoming ......................... 35.78ms DONE
+  2026-06-17 18:57:39 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-17 18:57:40 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-17 18:57:43 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-17 18:57:43 App\Jobs\SafResponse ...................... 25.65ms DONE
+  2026-06-17 18:57:48 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-17 18:57:48 App\Jobs\SafResponse ...................... 26.66ms DONE
+  2026-06-17 18:58:09 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-17 18:58:09 App\Jobs\SafResponse ..................... 120.21ms DONE
+  2026-06-17 18:59:09 App\Jobs\incoming .............................. RUNNING
+  2026-06-17 18:59:09 App\Jobs\incoming ........................ 194.46ms DONE
+  2026-06-17 18:59:09 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-17 18:59:10 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-17 18:59:32 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-17 18:59:32 App\Jobs\SafResponse ..................... 168.12ms DONE
+  2026-06-17 18:59:32 App\Jobs\incoming .............................. RUNNING
+  2026-06-17 18:59:32 App\Jobs\incoming ......................... 69.29ms DONE
+  2026-06-17 18:59:33 App\Jobs\OutgoingMessage ....................... RUNNING
+  2026-06-17 18:59:33 App\Jobs\OutgoingMessage ................. 263.27ms DONE
+  2026-06-17 18:59:34 App\Jobs\incoming .............................. RUNNING
+  2026-06-17 18:59:34 App\Jobs\incoming ......................... 28.72ms DONE
+  2026-06-17 18:59:34 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-17 18:59:35 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-17 18:59:47 App\Jobs\incoming .............................. RUNNING
+  2026-06-17 18:59:47 App\Jobs\incoming ......................... 31.09ms DONE
+  2026-06-17 18:59:47 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-17 18:59:48 App\Jobs\STKRequest ...................... 988.97ms DONE
+  2026-06-17 19:00:05 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-17 19:00:05 App\Jobs\SafResponse ...................... 40.82ms DONE
+  2026-06-17 19:00:11 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-17 19:00:11 App\Jobs\SafResponse ..................... 132.90ms DONE
+  2026-06-17 19:01:09 App\Jobs\incoming .............................. RUNNING
+  2026-06-17 19:01:09 App\Jobs\incoming ......................... 36.39ms DONE
+  2026-06-17 19:01:09 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-17 19:01:10 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-17 19:01:27 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-17 19:01:27 App\Jobs\SafResponse ...................... 49.04ms DONE
+  2026-06-17 19:01:27 App\Jobs\incoming .............................. RUNNING
+  2026-06-17 19:01:27 App\Jobs\incoming ........................ 175.83ms DONE
+  2026-06-17 19:01:27 App\Jobs\OutgoingMessage ....................... RUNNING
+  2026-06-17 19:01:27 App\Jobs\OutgoingMessage ................. 316.71ms DONE
+  2026-06-17 19:01:58 App\Jobs\incoming .............................. RUNNING
+  2026-06-17 19:01:58 App\Jobs\incoming ......................... 35.49ms DONE
+  2026-06-17 19:01:58 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-17 19:01:59 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-17 19:02:22 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-17 19:02:22 App\Jobs\SafResponse ...................... 48.91ms DONE
+  2026-06-17 19:02:50 App\Jobs\incoming .............................. RUNNING
+  2026-06-17 19:02:50 App\Jobs\incoming ......................... 45.00ms DONE
+  2026-06-17 19:02:50 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-17 19:02:51 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-17 19:03:08 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-17 19:03:08 App\Jobs\SafResponse ..................... 141.74ms DONE
+  2026-06-17 19:03:08 App\Jobs\incoming .............................. RUNNING
+  2026-06-17 19:03:08 App\Jobs\incoming ......................... 48.91ms DONE
+  2026-06-17 19:03:08 App\Jobs\OutgoingMessage ....................... RUNNING
+  2026-06-17 19:03:08 App\Jobs\OutgoingMessage .................. 69.57ms DONE
+  2026-06-17 19:04:30 App\Jobs\incoming .............................. RUNNING
+  2026-06-17 19:04:30 App\Jobs\incoming ......................... 98.26ms DONE
+  2026-06-17 19:04:30 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-17 19:04:31 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-17 19:04:48 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-17 19:04:48 App\Jobs\SafResponse ...................... 60.06ms DONE
+  2026-06-17 19:04:48 App\Jobs\incoming .............................. RUNNING
+  2026-06-17 19:04:48 App\Jobs\incoming ......................... 49.85ms DONE
+  2026-06-17 19:04:48 App\Jobs\OutgoingMessage ....................... RUNNING
+  2026-06-17 19:04:48 App\Jobs\OutgoingMessage ................. 136.22ms DONE
+  2026-06-17 19:35:39 App\Jobs\incoming .............................. RUNNING
+  2026-06-17 19:35:39 App\Jobs\incoming ......................... 39.65ms DONE
+  2026-06-17 19:35:39 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-17 19:35:40 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-17 19:35:57 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-17 19:35:57 App\Jobs\SafResponse ..................... 191.28ms DONE
+  2026-06-17 21:50:10 App\Jobs\incoming .............................. RUNNING
+  2026-06-17 21:50:10 App\Jobs\incoming ......................... 33.98ms DONE
+  2026-06-17 21:50:10 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-17 21:50:14 App\Jobs\STKRequest ............................ 3s DONE
+  2026-06-17 21:50:32 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-17 21:50:32 App\Jobs\SafResponse ...................... 44.23ms DONE
+  2026-06-17 21:50:32 App\Jobs\incoming .............................. RUNNING
+  2026-06-17 21:50:32 App\Jobs\incoming ........................ 100.92ms DONE
+  2026-06-17 21:50:32 App\Jobs\OutgoingMessage ....................... RUNNING
+  2026-06-17 21:50:32 App\Jobs\OutgoingMessage ................. 154.95ms DONE
+  2026-06-17 21:52:38 App\Jobs\incoming .............................. RUNNING
+  2026-06-17 21:52:39 App\Jobs\incoming ......................... 56.07ms DONE
+  2026-06-17 21:52:39 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-17 21:52:50 App\Jobs\STKRequest ........................... 11s DONE
+  2026-06-17 21:53:04 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-17 21:53:04 App\Jobs\SafResponse ..................... 227.73ms DONE
+  2026-06-17 21:53:04 App\Jobs\incoming .............................. RUNNING
+  2026-06-17 21:53:04 App\Jobs\incoming ........................ 132.56ms DONE
+  2026-06-17 21:53:04 App\Jobs\OutgoingMessage ....................... RUNNING
+  2026-06-17 21:53:04 App\Jobs\OutgoingMessage .................. 81.56ms DONE
+  2026-06-17 21:55:11 App\Jobs\incoming .............................. RUNNING
+  2026-06-17 21:55:11 App\Jobs\incoming ......................... 68.27ms DONE
+  2026-06-17 21:55:11 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-17 21:55:13 App\Jobs\STKRequest ............................ 2s DONE
+  2026-06-17 21:55:30 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-17 21:55:31 App\Jobs\SafResponse ...................... 90.96ms DONE
+  2026-06-17 21:55:31 App\Jobs\incoming .............................. RUNNING
+  2026-06-17 21:55:31 App\Jobs\incoming ........................ 132.56ms DONE
+  2026-06-17 21:55:31 App\Jobs\OutgoingMessage ....................... RUNNING
+  2026-06-17 21:55:31 App\Jobs\OutgoingMessage .................. 88.59ms DONE
+  2026-06-17 21:57:06 App\Jobs\incoming .............................. RUNNING
+  2026-06-17 21:57:06 App\Jobs\incoming ......................... 45.49ms DONE
+  2026-06-17 21:57:06 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-17 21:57:08 App\Jobs\STKRequest ............................ 2s DONE
+  2026-06-17 21:57:22 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-17 21:57:22 App\Jobs\SafResponse ...................... 65.03ms DONE
+  2026-06-17 21:57:22 App\Jobs\incoming .............................. RUNNING
+  2026-06-17 21:57:23 App\Jobs\incoming ........................ 103.53ms DONE
+  2026-06-17 21:57:23 App\Jobs\OutgoingMessage ....................... RUNNING
+  2026-06-17 21:57:23 App\Jobs\OutgoingMessage .................. 65.92ms DONE
+  2026-06-17 22:32:15 App\Jobs\incoming .............................. RUNNING
+  2026-06-17 22:32:15 App\Jobs\incoming ......................... 19.67ms DONE
+  2026-06-17 22:32:15 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-17 22:32:16 App\Jobs\incoming .............................. RUNNING
+  2026-06-17 22:32:16 App\Jobs\incoming ......................... 43.34ms DONE
+  2026-06-17 22:32:16 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-17 22:32:17 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-17 22:32:18 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-17 22:32:21 App\Jobs\incoming .............................. RUNNING
+  2026-06-17 22:32:21 App\Jobs\incoming ......................... 30.31ms DONE
+  2026-06-17 22:32:21 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-17 22:32:23 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-17 22:32:35 App\Jobs\incoming .............................. RUNNING
+  2026-06-17 22:32:35 App\Jobs\incoming ......................... 41.29ms DONE
+  2026-06-17 22:32:35 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-17 22:32:37 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-17 22:32:41 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-17 22:32:41 App\Jobs\SafResponse ..................... 121.84ms DONE
+  2026-06-17 22:32:43 App\Jobs\incoming .............................. RUNNING
+  2026-06-17 22:32:43 App\Jobs\incoming ........................ 192.09ms DONE
+  2026-06-17 22:32:43 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-17 22:32:44 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-17 22:32:44 App\Jobs\SafResponse ...................... 97.50ms DONE
+  2026-06-17 22:32:44 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-17 22:32:47 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-17 22:32:47 App\Jobs\SafResponse ...................... 11.04ms DONE
+  2026-06-17 22:32:56 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-17 22:32:56 App\Jobs\SafResponse ...................... 29.20ms DONE
+  2026-06-17 22:33:14 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-17 22:33:14 App\Jobs\SafResponse ...................... 20.74ms DONE
+  2026-06-17 22:33:38 App\Jobs\incoming .............................. RUNNING
+  2026-06-17 22:33:38 App\Jobs\incoming ......................... 72.38ms DONE
+  2026-06-17 22:33:38 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-17 22:33:40 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-17 22:34:11 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-17 22:34:11 App\Jobs\SafResponse ...................... 25.42ms DONE
+  2026-06-17 22:34:11 App\Jobs\incoming .............................. RUNNING
+  2026-06-17 22:34:12 App\Jobs\incoming ........................ 133.23ms DONE
+  2026-06-17 22:34:12 App\Jobs\OutgoingMessage ....................... RUNNING
+  2026-06-17 22:34:12 App\Jobs\OutgoingMessage ................. 283.75ms DONE
+  2026-06-17 22:36:27 App\Jobs\incoming .............................. RUNNING
+  2026-06-17 22:36:27 App\Jobs\incoming ......................... 91.28ms DONE
+  2026-06-17 22:36:27 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-17 22:36:29 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-17 22:37:01 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-17 22:37:01 App\Jobs\SafResponse ...................... 95.02ms DONE
+  2026-06-17 22:37:01 App\Jobs\incoming .............................. RUNNING
+  2026-06-17 22:37:01 App\Jobs\OutgoingMessage ....................... RUNNING
+  2026-06-17 22:37:01 App\Jobs\incoming ........................ 189.78ms DONE
+  2026-06-17 22:37:01 App\Jobs\OutgoingMessage ................. 281.91ms DONE
+  2026-06-17 22:38:41 App\Jobs\incoming .............................. RUNNING
+  2026-06-17 22:38:41 App\Jobs\incoming ......................... 38.02ms DONE
+  2026-06-17 22:38:41 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-17 22:38:42 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-17 22:39:08 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-17 22:39:08 App\Jobs\SafResponse ...................... 27.15ms DONE
+  2026-06-17 22:39:08 App\Jobs\incoming .............................. RUNNING
+  2026-06-17 22:39:08 App\Jobs\incoming ......................... 84.76ms DONE
+  2026-06-17 22:39:08 App\Jobs\OutgoingMessage ....................... RUNNING
+  2026-06-17 22:39:09 App\Jobs\OutgoingMessage ................. 294.61ms DONE
+  2026-06-17 22:41:07 App\Jobs\incoming .............................. RUNNING
+  2026-06-17 22:41:07 App\Jobs\incoming ......................... 11.78ms DONE
+  2026-06-17 22:41:07 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-17 22:41:08 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-17 22:41:32 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-17 22:41:32 App\Jobs\SafResponse ...................... 29.13ms DONE
+  2026-06-17 22:41:32 App\Jobs\incoming .............................. RUNNING
+  2026-06-17 22:41:33 App\Jobs\incoming ......................... 59.41ms DONE
+  2026-06-17 22:41:33 App\Jobs\OutgoingMessage ....................... RUNNING
+  2026-06-17 22:41:33 App\Jobs\OutgoingMessage .................. 70.74ms DONE
+  2026-06-17 22:43:36 App\Jobs\incoming .............................. RUNNING
+  2026-06-17 22:43:36 App\Jobs\incoming ......................... 37.31ms DONE
+  2026-06-17 22:43:36 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-17 22:43:38 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-17 22:44:10 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-17 22:44:11 App\Jobs\SafResponse ...................... 95.48ms DONE
+  2026-06-17 22:44:11 App\Jobs\incoming .............................. RUNNING
+  2026-06-17 22:44:11 App\Jobs\incoming ......................... 44.64ms DONE
+  2026-06-17 22:44:11 App\Jobs\OutgoingMessage ....................... RUNNING
+  2026-06-17 22:44:11 App\Jobs\OutgoingMessage .................. 99.66ms DONE
+  2026-06-17 23:20:37 App\Jobs\incoming .............................. RUNNING
+  2026-06-17 23:20:37 App\Jobs\incoming ......................... 56.68ms DONE
+  2026-06-17 23:20:37 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-17 23:20:40 App\Jobs\STKRequest ............................ 2s DONE
+  2026-06-17 23:20:52 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-17 23:20:52 App\Jobs\SafResponse ...................... 32.43ms DONE
+  2026-06-17 23:21:18 App\Jobs\incoming .............................. RUNNING
+  2026-06-17 23:21:18 App\Jobs\incoming ......................... 28.26ms DONE
+  2026-06-17 23:21:18 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-17 23:21:19 App\Jobs\STKRequest ...................... 887.86ms DONE
+  2026-06-17 23:21:23 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-17 23:21:23 App\Jobs\SafResponse ...................... 27.54ms DONE
+  2026-06-17 23:23:02 App\Jobs\incoming .............................. RUNNING
+  2026-06-17 23:23:02 App\Jobs\incoming ......................... 20.36ms DONE
+  2026-06-17 23:23:02 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-17 23:23:03 App\Jobs\STKRequest ...................... 816.02ms DONE
+  2026-06-17 23:23:29 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-17 23:23:29 App\Jobs\SafResponse ...................... 13.90ms DONE
+  2026-06-17 23:24:53 App\Jobs\incoming .............................. RUNNING
+  2026-06-17 23:24:53 App\Jobs\incoming ......................... 21.84ms DONE
+  2026-06-17 23:24:53 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-17 23:24:54 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-17 23:25:09 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-17 23:25:09 App\Jobs\SafResponse ...................... 41.07ms DONE
+  2026-06-18 00:59:22 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 00:59:22 App\Jobs\incoming ......................... 39.85ms DONE
+  2026-06-18 00:59:22 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 00:59:24 App\Jobs\STKRequest ............................ 2s DONE
+  2026-06-18 00:59:28 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 00:59:28 App\Jobs\SafResponse ...................... 10.42ms DONE
+  2026-06-18 01:01:15 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 01:01:15 App\Jobs\incoming ......................... 38.87ms DONE
+  2026-06-18 01:01:15 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 01:01:16 App\Jobs\STKRequest ...................... 976.14ms DONE
+  2026-06-18 01:01:17 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 01:01:17 App\Jobs\SafResponse ...................... 87.39ms FAIL
+  2026-06-18 01:01:17 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 01:01:17 App\Jobs\SafResponse ...................... 26.79ms FAIL
+  2026-06-18 01:01:17 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 01:01:18 App\Jobs\SafResponse ..................... 275.92ms FAIL
+  2026-06-18 01:01:31 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 01:01:31 App\Jobs\incoming ......................... 35.85ms DONE
+  2026-06-18 01:01:31 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 01:01:32 App\Jobs\STKRequest ...................... 801.61ms DONE
+  2026-06-18 01:01:35 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 01:01:35 App\Jobs\SafResponse ...................... 19.22ms DONE
+  2026-06-18 01:02:11 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 01:02:11 App\Jobs\incoming ......................... 20.77ms DONE
+  2026-06-18 01:02:11 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 01:02:12 App\Jobs\STKRequest ...................... 927.78ms DONE
+  2026-06-18 01:02:15 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 01:02:15 App\Jobs\SafResponse ...................... 14.79ms DONE
+  2026-06-18 01:02:33 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 01:02:33 App\Jobs\incoming ......................... 37.39ms DONE
+  2026-06-18 01:02:33 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 01:02:35 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 01:02:39 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 01:02:39 App\Jobs\SafResponse ...................... 11.36ms DONE
+  2026-06-18 01:03:45 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 01:03:45 App\Jobs\incoming ......................... 52.85ms DONE
+  2026-06-18 01:03:45 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 01:03:46 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 01:03:50 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 01:03:50 App\Jobs\SafResponse ...................... 28.93ms DONE
+  2026-06-18 01:07:53 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 01:07:53 App\Jobs\incoming ......................... 35.04ms DONE
+  2026-06-18 01:07:53 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 01:07:53 App\Jobs\STKRequest ...................... 875.80ms DONE
+  2026-06-18 01:07:57 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 01:07:57 App\Jobs\SafResponse ...................... 35.24ms DONE
+  2026-06-18 03:15:52 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 03:15:52 App\Jobs\incoming ......................... 30.29ms DONE
+  2026-06-18 03:15:52 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 03:15:54 App\Jobs\STKRequest ............................ 2s DONE
+  2026-06-18 03:16:13 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 03:16:13 App\Jobs\SafResponse ...................... 61.90ms DONE
+  2026-06-18 03:18:24 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 03:18:24 App\Jobs\incoming ......................... 32.50ms DONE
+  2026-06-18 03:18:24 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 03:18:25 App\Jobs\STKRequest ...................... 832.88ms DONE
+  2026-06-18 03:18:30 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 03:18:30 App\Jobs\SafResponse ...................... 10.07ms DONE
+  2026-06-18 03:21:18 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 03:21:18 App\Jobs\incoming ......................... 23.29ms DONE
+  2026-06-18 03:21:18 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 03:21:18 App\Jobs\STKRequest ...................... 931.89ms DONE
+  2026-06-18 03:21:22 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 03:21:22 App\Jobs\SafResponse ...................... 21.39ms DONE
+  2026-06-18 06:37:44 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 06:37:44 App\Jobs\incoming ......................... 29.88ms DONE
+  2026-06-18 06:37:44 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 06:37:49 App\Jobs\STKRequest ............................ 4s DONE
+  2026-06-18 06:38:18 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 06:38:18 App\Jobs\SafResponse ...................... 63.27ms DONE
+  2026-06-18 06:38:18 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 06:38:18 App\Jobs\incoming ........................ 191.99ms DONE
+  2026-06-18 06:38:18 App\Jobs\OutgoingMessage ....................... RUNNING
+  2026-06-18 06:38:18 App\Jobs\OutgoingMessage ................. 293.14ms DONE
+  2026-06-18 06:39:55 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 06:39:55 App\Jobs\incoming ......................... 35.10ms DONE
+  2026-06-18 06:39:55 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 06:39:56 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 06:40:01 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 06:40:01 App\Jobs\SafResponse ...................... 87.30ms DONE
+  2026-06-18 06:40:01 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 06:40:01 App\Jobs\incoming ......................... 70.81ms DONE
+  2026-06-18 06:40:02 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 06:40:03 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 06:40:04 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 06:40:04 App\Jobs\incoming ......................... 61.69ms DONE
+  2026-06-18 06:40:04 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 06:40:05 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 06:40:08 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 06:40:08 App\Jobs\SafResponse ...................... 86.40ms DONE
+  2026-06-18 06:40:08 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 06:40:08 App\Jobs\SafResponse ...................... 24.92ms DONE
+  2026-06-18 06:41:59 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 06:41:59 App\Jobs\incoming ......................... 31.86ms DONE
+  2026-06-18 06:41:59 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 06:42:00 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 06:42:06 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 06:42:06 App\Jobs\SafResponse ...................... 13.20ms DONE
+  2026-06-18 06:44:49 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 06:44:49 App\Jobs\incoming ......................... 29.72ms DONE
+  2026-06-18 06:44:49 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 06:44:50 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 06:45:16 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 06:45:17 App\Jobs\SafResponse ...................... 66.76ms DONE
+  2026-06-18 06:45:17 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 06:45:17 App\Jobs\incoming ........................ 211.23ms DONE
+  2026-06-18 06:45:17 App\Jobs\OutgoingMessage ....................... RUNNING
+  2026-06-18 06:45:17 App\Jobs\OutgoingMessage ................. 278.31ms DONE
+  2026-06-18 07:58:00 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 07:58:00 App\Jobs\incoming ......................... 61.55ms DONE
+  2026-06-18 07:58:00 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 07:58:03 App\Jobs\STKRequest ............................ 3s DONE
+  2026-06-18 07:58:33 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 07:58:33 App\Jobs\SafResponse ...................... 29.96ms DONE
+  2026-06-18 08:12:37 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 08:12:37 App\Jobs\incoming ......................... 26.08ms DONE
+  2026-06-18 08:12:37 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 08:12:38 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 08:13:22 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 08:13:22 App\Jobs\SafResponse ...................... 32.74ms DONE
+  2026-06-18 08:13:22 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 08:13:22 App\Jobs\incoming ......................... 98.75ms DONE
+  2026-06-18 08:13:22 App\Jobs\OutgoingMessage ....................... RUNNING
+  2026-06-18 08:13:22 App\Jobs\OutgoingMessage ................. 257.65ms DONE
+  2026-06-18 08:20:22 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 08:20:22 App\Jobs\incoming ......................... 53.27ms DONE
+  2026-06-18 08:20:22 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 08:20:23 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 08:20:28 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 08:20:28 App\Jobs\SafResponse ...................... 17.36ms DONE
+  2026-06-18 08:20:53 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 08:20:53 App\Jobs\incoming ......................... 40.14ms DONE
+  2026-06-18 08:20:54 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 08:20:55 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 08:21:19 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 08:21:19 App\Jobs\SafResponse ...................... 23.43ms DONE
+  2026-06-18 08:21:45 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 08:21:45 App\Jobs\incoming ......................... 21.42ms DONE
+  2026-06-18 08:21:45 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 08:21:46 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 08:22:04 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 08:22:04 App\Jobs\SafResponse ...................... 20.07ms DONE
+  2026-06-18 08:22:20 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 08:22:20 App\Jobs\incoming ......................... 18.40ms DONE
+  2026-06-18 08:22:20 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 08:22:26 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 08:22:26 App\Jobs\incoming ......................... 81.25ms DONE
+  2026-06-18 08:22:26 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 08:22:26 App\Jobs\STKRequest ............................ 5s DONE
+  2026-06-18 08:22:27 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 08:22:30 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 08:22:30 App\Jobs\SafResponse ...................... 46.99ms DONE
+  2026-06-18 08:22:35 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 08:22:36 App\Jobs\incoming ......................... 40.50ms DONE
+  2026-06-18 08:22:36 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 08:22:36 App\Jobs\STKRequest ...................... 864.37ms DONE
+  2026-06-18 08:22:48 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 08:22:48 App\Jobs\SafResponse ...................... 15.81ms DONE
+  2026-06-18 08:22:54 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 08:22:54 App\Jobs\SafResponse ...................... 14.88ms DONE
+  2026-06-18 08:22:57 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 08:22:57 App\Jobs\incoming ......................... 36.79ms DONE
+  2026-06-18 08:22:57 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 08:22:58 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 08:23:08 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 08:23:08 App\Jobs\SafResponse ...................... 22.32ms DONE
+  2026-06-18 08:23:56 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 08:23:56 App\Jobs\incoming ......................... 41.08ms DONE
+  2026-06-18 08:23:56 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 08:23:57 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 08:24:12 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 08:24:12 App\Jobs\incoming ......................... 39.91ms DONE
+  2026-06-18 08:24:12 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 08:24:12 App\Jobs\SafResponse ...................... 54.77ms DONE
+  2026-06-18 08:24:12 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 08:24:13 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 08:24:34 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 08:24:34 App\Jobs\incoming ......................... 53.74ms DONE
+  2026-06-18 08:24:34 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 08:24:35 App\Jobs\STKRequest ...................... 841.61ms DONE
+  2026-06-18 08:24:35 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 08:24:35 App\Jobs\incoming ......................... 25.80ms DONE
+  2026-06-18 08:24:35 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 08:24:36 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 08:24:39 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 08:24:39 App\Jobs\SafResponse ...................... 36.33ms DONE
+  2026-06-18 08:24:42 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 08:24:42 App\Jobs\incoming ......................... 90.61ms DONE
+  2026-06-18 08:24:42 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 08:24:44 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 08:24:46 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 08:24:46 App\Jobs\incoming ......................... 57.66ms DONE
+  2026-06-18 08:24:46 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 08:24:48 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 08:24:58 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 08:24:58 App\Jobs\SafResponse ...................... 56.64ms DONE
+  2026-06-18 08:24:59 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 08:24:59 App\Jobs\SafResponse ...................... 49.47ms DONE
+  2026-06-18 08:25:03 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 08:25:03 App\Jobs\SafResponse ..................... 113.25ms DONE
+  2026-06-18 08:25:03 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 08:25:04 App\Jobs\incoming ........................ 339.49ms DONE
+  2026-06-18 08:25:04 App\Jobs\OutgoingMessage ....................... RUNNING
+  2026-06-18 08:25:04 App\Jobs\OutgoingMessage ................. 272.58ms DONE
+  2026-06-18 08:25:05 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 08:25:05 App\Jobs\SafResponse ...................... 82.26ms DONE
+  2026-06-18 08:25:19 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 08:25:19 App\Jobs\incoming ......................... 39.68ms DONE
+  2026-06-18 08:25:19 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 08:25:21 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 08:25:30 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 08:25:30 App\Jobs\SafResponse ...................... 26.41ms DONE
+  2026-06-18 08:26:17 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 08:26:17 App\Jobs\incoming ......................... 28.71ms DONE
+  2026-06-18 08:26:17 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 08:26:18 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 08:26:42 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 08:26:42 App\Jobs\SafResponse ...................... 52.27ms DONE
+  2026-06-18 08:26:42 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 08:26:42 App\Jobs\incoming ......................... 73.28ms DONE
+  2026-06-18 08:26:42 App\Jobs\OutgoingMessage ....................... RUNNING
+  2026-06-18 08:26:42 App\Jobs\OutgoingMessage ................. 301.29ms DONE
+  2026-06-18 08:28:43 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 08:28:43 App\Jobs\incoming ......................... 35.62ms DONE
+  2026-06-18 08:28:43 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 08:28:44 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 08:29:00 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 08:29:00 App\Jobs\SafResponse ...................... 58.17ms DONE
+  2026-06-18 08:29:00 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 08:29:00 App\Jobs\incoming ........................ 136.00ms DONE
+  2026-06-18 08:29:00 App\Jobs\OutgoingMessage ....................... RUNNING
+  2026-06-18 08:29:00 App\Jobs\OutgoingMessage ................. 387.23ms DONE
+  2026-06-18 08:29:15 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 08:29:15 App\Jobs\incoming ......................... 47.92ms DONE
+  2026-06-18 08:29:15 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 08:29:16 App\Jobs\STKRequest ...................... 852.21ms DONE
+  2026-06-18 08:29:46 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 08:29:46 App\Jobs\SafResponse ...................... 29.43ms DONE
+  2026-06-18 08:31:21 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 08:31:21 App\Jobs\incoming ......................... 26.05ms DONE
+  2026-06-18 08:31:21 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 08:31:22 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 08:31:51 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 08:31:51 App\Jobs\SafResponse ...................... 23.68ms DONE
+  2026-06-18 08:32:15 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 08:32:15 App\Jobs\incoming ......................... 27.94ms DONE
+  2026-06-18 08:32:15 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 08:32:17 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 08:32:34 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 08:32:34 App\Jobs\SafResponse ...................... 18.46ms DONE
+  2026-06-18 08:32:48 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 08:32:48 App\Jobs\incoming ......................... 28.59ms DONE
+  2026-06-18 08:32:48 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 08:32:49 App\Jobs\STKRequest ...................... 898.50ms DONE
+  2026-06-18 08:33:03 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 08:33:03 App\Jobs\SafResponse ..................... 109.27ms DONE
+  2026-06-18 08:37:21 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 08:37:21 App\Jobs\incoming ......................... 22.45ms DONE
+  2026-06-18 08:37:21 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 08:37:22 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 08:37:26 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 08:37:26 App\Jobs\SafResponse ...................... 70.65ms DONE
+  2026-06-18 08:37:44 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 08:37:44 App\Jobs\incoming ......................... 30.42ms DONE
+  2026-06-18 08:37:44 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 08:37:45 App\Jobs\STKRequest ...................... 835.84ms DONE
+  2026-06-18 08:38:13 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 08:38:13 App\Jobs\SafResponse ...................... 43.53ms DONE
+  2026-06-18 08:39:51 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 08:39:52 App\Jobs\incoming ......................... 32.61ms DONE
+  2026-06-18 08:39:52 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 08:39:52 App\Jobs\STKRequest ...................... 922.04ms DONE
+  2026-06-18 08:40:07 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 08:40:07 App\Jobs\SafResponse ...................... 30.65ms DONE
+  2026-06-18 08:40:07 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 08:40:07 App\Jobs\incoming ......................... 70.71ms DONE
+  2026-06-18 08:40:07 App\Jobs\OutgoingMessage ....................... RUNNING
+  2026-06-18 08:40:08 App\Jobs\OutgoingMessage ................. 281.49ms DONE
+  2026-06-18 09:31:22 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 09:31:22 App\Jobs\incoming ........................ 219.22ms DONE
+  2026-06-18 09:31:22 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 09:31:24 App\Jobs\STKRequest ............................ 2s DONE
+  2026-06-18 09:31:54 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 09:31:54 App\Jobs\SafResponse ...................... 17.12ms DONE
+  2026-06-18 09:32:11 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 09:32:11 App\Jobs\incoming ........................ 114.05ms DONE
+  2026-06-18 09:32:11 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 09:32:12 App\Jobs\STKRequest ...................... 869.86ms DONE
+  2026-06-18 09:32:15 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 09:32:15 App\Jobs\incoming ......................... 32.41ms DONE
+  2026-06-18 09:32:15 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 09:32:15 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 09:32:15 App\Jobs\SafResponse ...................... 26.87ms DONE
+  2026-06-18 09:32:16 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 09:32:36 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 09:32:37 App\Jobs\SafResponse ...................... 53.51ms DONE
+  2026-06-18 09:42:14 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 09:42:14 App\Jobs\incoming ......................... 48.01ms DONE
+  2026-06-18 09:42:14 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 09:42:15 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 09:42:30 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 09:42:30 App\Jobs\SafResponse ...................... 37.73ms DONE
+  2026-06-18 09:42:30 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 09:42:30 App\Jobs\incoming ......................... 53.01ms DONE
+  2026-06-18 09:42:30 App\Jobs\OutgoingMessage ....................... RUNNING
+  2026-06-18 09:42:30 App\Jobs\OutgoingMessage ................. 297.88ms DONE
+  2026-06-18 09:43:31 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 09:43:31 App\Jobs\incoming ......................... 52.22ms DONE
+  2026-06-18 09:43:31 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 09:43:32 App\Jobs\STKRequest ...................... 890.97ms DONE
+  2026-06-18 09:43:36 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 09:43:36 App\Jobs\SafResponse ...................... 64.48ms DONE
+  2026-06-18 09:45:38 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 09:45:38 App\Jobs\incoming ......................... 22.02ms DONE
+  2026-06-18 09:45:38 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 09:45:40 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 09:45:53 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 09:45:53 App\Jobs\SafResponse ...................... 14.42ms DONE
+  2026-06-18 09:59:18 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 09:59:18 App\Jobs\incoming ......................... 49.97ms DONE
+  2026-06-18 09:59:18 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 09:59:19 App\Jobs\STKRequest ...................... 865.02ms DONE
+  2026-06-18 09:59:43 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 09:59:43 App\Jobs\SafResponse ...................... 14.05ms DONE
+  2026-06-18 10:00:43 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 10:00:43 App\Jobs\incoming ......................... 79.05ms DONE
+  2026-06-18 10:00:43 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 10:00:45 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 10:01:08 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 10:01:08 App\Jobs\SafResponse ..................... 105.24ms DONE
+  2026-06-18 10:01:57 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 10:01:58 App\Jobs\incoming ......................... 56.89ms DONE
+  2026-06-18 10:01:58 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 10:01:58 App\Jobs\STKRequest ...................... 845.75ms DONE
+  2026-06-18 10:02:07 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 10:02:07 App\Jobs\SafResponse ...................... 27.55ms DONE
+  2026-06-18 10:07:19 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 10:07:19 App\Jobs\incoming ......................... 46.48ms DONE
+  2026-06-18 10:07:19 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 10:07:20 App\Jobs\STKRequest ...................... 915.63ms DONE
+  2026-06-18 10:07:49 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 10:07:49 App\Jobs\SafResponse ...................... 21.18ms DONE
+  2026-06-18 10:13:29 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 10:13:29 App\Jobs\incoming ......................... 47.12ms DONE
+  2026-06-18 10:13:29 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 10:13:31 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 10:14:02 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 10:14:02 App\Jobs\SafResponse ...................... 26.33ms DONE
+  2026-06-18 10:14:02 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 10:14:02 App\Jobs\incoming ......................... 72.94ms DONE
+  2026-06-18 10:14:02 App\Jobs\OutgoingMessage ....................... RUNNING
+  2026-06-18 10:14:03 App\Jobs\OutgoingMessage ................. 294.16ms DONE
+  2026-06-18 10:55:13 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 10:55:13 App\Jobs\incoming ......................... 54.73ms DONE
+  2026-06-18 10:55:13 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 10:55:15 App\Jobs\STKRequest ............................ 2s DONE
+  2026-06-18 10:55:24 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 10:55:24 App\Jobs\incoming ......................... 34.38ms DONE
+  2026-06-18 10:55:24 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 10:55:24 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 10:55:24 App\Jobs\incoming ......................... 58.19ms DONE
+  2026-06-18 10:55:24 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 10:55:25 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 10:55:25 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 10:55:31 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 10:55:31 App\Jobs\incoming ......................... 50.11ms DONE
+  2026-06-18 10:55:31 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 10:55:33 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 10:55:36 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 10:55:36 App\Jobs\incoming ......................... 29.44ms DONE
+  2026-06-18 10:55:36 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 10:55:36 App\Jobs\SafResponse ...................... 15.78ms DONE
+  2026-06-18 10:55:36 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 10:55:37 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 10:55:44 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 10:55:44 App\Jobs\SafResponse ...................... 53.41ms DONE
+  2026-06-18 10:55:50 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 10:55:50 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 10:55:50 App\Jobs\SafResponse ...................... 48.89ms DONE
+  2026-06-18 10:55:50 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 10:55:50 App\Jobs\SafResponse ...................... 74.89ms DONE
+  2026-06-18 10:55:50 App\Jobs\incoming ........................ 150.52ms DONE
+  2026-06-18 10:55:50 App\Jobs\OutgoingMessage ....................... RUNNING
+  2026-06-18 10:55:50 App\Jobs\OutgoingMessage .................. 68.97ms DONE
+  2026-06-18 10:55:56 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 10:55:56 App\Jobs\SafResponse ...................... 14.07ms DONE
+  2026-06-18 10:56:29 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 10:56:29 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 10:56:29 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 10:56:29 App\Jobs\incoming ......................... 33.99ms DONE
+  2026-06-18 10:56:29 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 10:56:29 App\Jobs\incoming ......................... 56.69ms DONE
+  2026-06-18 10:56:29 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 10:56:29 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 10:56:29 App\Jobs\incoming ......................... 56.10ms DONE
+  2026-06-18 10:56:30 App\Jobs\STKRequest ...................... 972.55ms DONE
+  2026-06-18 10:56:30 App\Jobs\STKRequest ...................... 993.74ms DONE
+  2026-06-18 10:56:31 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 10:56:33 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 10:56:33 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 10:56:33 App\Jobs\incoming ......................... 90.70ms DONE
+  2026-06-18 10:56:34 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 10:56:34 App\Jobs\SafResponse ...................... 28.48ms DONE
+  2026-06-18 10:56:35 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 10:56:39 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 10:56:40 App\Jobs\incoming ......................... 16.20ms DONE
+  2026-06-18 10:56:40 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 10:56:40 App\Jobs\incoming ......................... 67.81ms DONE
+  2026-06-18 10:56:40 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 10:56:40 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 10:56:41 App\Jobs\STKRequest ...................... 932.06ms DONE
+  2026-06-18 10:56:41 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 10:56:44 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 10:56:44 App\Jobs\incoming ......................... 58.96ms DONE
+  2026-06-18 10:56:44 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 10:56:44 App\Jobs\incoming ......................... 59.02ms DONE
+  2026-06-18 10:56:44 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 10:56:44 App\Jobs\SafResponse ...................... 35.32ms DONE
+  2026-06-18 10:56:44 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 10:56:44 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 10:56:45 App\Jobs\STKRequest ...................... 933.79ms DONE
+  2026-06-18 10:56:45 App\Jobs\STKRequest ...................... 855.98ms DONE
+  2026-06-18 10:56:47 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 10:56:47 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 10:56:47 App\Jobs\SafResponse ...................... 25.85ms DONE
+  2026-06-18 10:56:47 App\Jobs\SafResponse ...................... 19.98ms DONE
+  2026-06-18 10:56:47 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 10:56:47 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 10:56:47 App\Jobs\SafResponse ...................... 14.44ms DONE
+  2026-06-18 10:56:48 App\Jobs\incoming ......................... 43.30ms DONE
+  2026-06-18 10:56:48 App\Jobs\OutgoingMessage ....................... RUNNING
+  2026-06-18 10:56:48 App\Jobs\OutgoingMessage .................. 50.52ms DONE
+  2026-06-18 10:56:54 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 10:56:54 App\Jobs\incoming ......................... 27.03ms DONE
+  2026-06-18 10:56:54 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 10:56:55 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 10:57:06 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 10:57:06 App\Jobs\incoming ......................... 64.38ms DONE
+  2026-06-18 10:57:06 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 10:57:07 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 10:57:07 App\Jobs\SafResponse ...................... 13.00ms DONE
+  2026-06-18 10:57:07 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 10:57:10 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 10:57:10 App\Jobs\SafResponse ...................... 39.16ms DONE
+  2026-06-18 10:57:10 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 10:57:10 App\Jobs\SafResponse ...................... 30.89ms DONE
+  2026-06-18 10:57:12 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 10:57:12 App\Jobs\SafResponse ...................... 18.70ms DONE
+  2026-06-18 10:57:18 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 10:57:18 App\Jobs\incoming ......................... 53.09ms DONE
+  2026-06-18 10:57:18 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 10:57:18 App\Jobs\incoming ......................... 15.46ms DONE
+  2026-06-18 10:57:18 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 10:57:18 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 10:57:19 App\Jobs\STKRequest ...................... 864.34ms DONE
+  2026-06-18 10:57:20 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 10:57:25 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 10:57:25 App\Jobs\SafResponse ...................... 37.95ms DONE
+  2026-06-18 10:57:25 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 10:57:25 App\Jobs\incoming ......................... 38.41ms DONE
+  2026-06-18 10:57:25 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 10:57:26 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 10:57:34 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 10:57:34 App\Jobs\SafResponse ...................... 19.29ms DONE
+  2026-06-18 10:57:40 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 10:57:40 App\Jobs\SafResponse ...................... 20.29ms DONE
+  2026-06-18 10:57:40 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 10:57:40 App\Jobs\incoming ......................... 39.98ms DONE
+  2026-06-18 10:57:40 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 10:57:41 App\Jobs\STKRequest ...................... 941.07ms DONE
+  2026-06-18 10:57:47 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 10:57:47 App\Jobs\SafResponse ...................... 25.06ms DONE
+  2026-06-18 10:57:59 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 10:57:59 App\Jobs\incoming ......................... 44.48ms DONE
+  2026-06-18 10:57:59 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 10:58:00 App\Jobs\STKRequest ...................... 955.80ms DONE
+  2026-06-18 10:58:02 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 10:58:02 App\Jobs\SafResponse ...................... 32.01ms DONE
+  2026-06-18 10:58:02 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 10:58:02 App\Jobs\incoming ......................... 64.95ms DONE
+  2026-06-18 10:58:02 App\Jobs\OutgoingMessage ....................... RUNNING
+  2026-06-18 10:58:02 App\Jobs\OutgoingMessage .................. 77.15ms DONE
+  2026-06-18 10:58:03 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 10:58:03 App\Jobs\SafResponse ...................... 24.41ms DONE
+  2026-06-18 10:58:56 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 10:58:56 App\Jobs\incoming ......................... 39.15ms DONE
+  2026-06-18 10:58:57 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 10:58:57 App\Jobs\STKRequest ...................... 861.40ms DONE
+  2026-06-18 10:59:12 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 10:59:12 App\Jobs\SafResponse ...................... 27.44ms DONE
+  2026-06-18 10:59:37 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 10:59:37 App\Jobs\incoming ......................... 20.11ms DONE
+  2026-06-18 10:59:37 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 10:59:37 App\Jobs\STKRequest ...................... 804.19ms DONE
+  2026-06-18 10:59:55 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 10:59:55 App\Jobs\incoming ......................... 36.62ms DONE
+  2026-06-18 10:59:55 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 10:59:56 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 11:00:06 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 11:00:06 App\Jobs\SafResponse ...................... 24.37ms DONE
+  2026-06-18 11:00:12 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 11:00:13 App\Jobs\SafResponse ..................... 147.20ms DONE
+  2026-06-18 11:00:13 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 11:00:13 App\Jobs\incoming ......................... 51.58ms DONE
+  2026-06-18 11:00:13 App\Jobs\OutgoingMessage ....................... RUNNING
+  2026-06-18 11:00:13 App\Jobs\OutgoingMessage .................. 72.54ms DONE
+  2026-06-18 11:03:01 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 11:03:01 App\Jobs\incoming ......................... 75.24ms DONE
+  2026-06-18 11:03:01 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 11:03:02 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 11:03:15 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 11:03:15 App\Jobs\SafResponse ...................... 63.89ms DONE
+  2026-06-18 11:03:15 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 11:03:15 App\Jobs\incoming ........................ 401.11ms DONE
+  2026-06-18 11:03:15 App\Jobs\OutgoingMessage ....................... RUNNING
+  2026-06-18 11:03:15 App\Jobs\OutgoingMessage .................. 63.88ms DONE
+  2026-06-18 11:08:05 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 11:08:05 App\Jobs\incoming ......................... 30.97ms DONE
+  2026-06-18 11:08:05 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 11:08:06 App\Jobs\STKRequest ...................... 952.11ms DONE
+  2026-06-18 11:08:26 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 11:08:26 App\Jobs\SafResponse ...................... 32.49ms DONE
+  2026-06-18 11:08:26 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 11:08:26 App\Jobs\incoming ......................... 78.32ms DONE
+  2026-06-18 11:08:26 App\Jobs\OutgoingMessage ....................... RUNNING
+  2026-06-18 11:08:26 App\Jobs\OutgoingMessage ................. 118.01ms DONE
+  2026-06-18 11:35:50 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 11:35:50 App\Jobs\incoming ......................... 39.40ms DONE
+  2026-06-18 11:35:50 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 11:35:52 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 11:36:10 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 11:36:10 App\Jobs\SafResponse ...................... 17.16ms DONE
+  2026-06-18 11:51:02 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 11:51:02 App\Jobs\incoming ......................... 99.95ms DONE
+  2026-06-18 11:51:02 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 11:51:08 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 11:51:08 App\Jobs\incoming ......................... 35.07ms DONE
+  2026-06-18 11:51:08 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 11:51:08 App\Jobs\incoming ......................... 66.48ms DONE
+  2026-06-18 11:51:08 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 11:51:08 App\Jobs\incoming ......................... 70.98ms DONE
+  2026-06-18 11:51:08 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 11:51:08 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 11:51:09 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 11:51:09 App\Jobs\STKRequest ...................... 970.01ms DONE
+  2026-06-18 11:51:10 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 11:51:11 App\Jobs\STKRequest ............................ 3s DONE
+  2026-06-18 11:51:11 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 11:51:11 App\Jobs\incoming ......................... 44.43ms DONE
+  2026-06-18 11:51:11 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 11:51:12 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 11:51:12 App\Jobs\incoming ......................... 99.45ms DONE
+  2026-06-18 11:51:12 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 11:51:12 App\Jobs\STKRequest ...................... 917.70ms DONE
+  2026-06-18 11:51:13 App\Jobs\STKRequest ...................... 878.58ms DONE
+  2026-06-18 11:51:14 App\Jobs\STKRequest ........................... 11s DONE
+  2026-06-18 11:51:15 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 11:51:15 App\Jobs\incoming ......................... 63.96ms DONE
+  2026-06-18 11:51:15 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 11:51:16 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 11:51:16 App\Jobs\incoming ......................... 60.51ms DONE
+  2026-06-18 11:51:16 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 11:51:16 App\Jobs\STKRequest ...................... 891.79ms DONE
+  2026-06-18 11:51:16 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 11:51:16 App\Jobs\SafResponse ...................... 41.95ms DONE
+  2026-06-18 11:51:17 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 11:51:17 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 11:51:17 App\Jobs\incoming ......................... 35.82ms DONE
+  2026-06-18 11:51:17 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 11:51:19 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 11:51:19 App\Jobs\incoming ......................... 30.82ms DONE
+  2026-06-18 11:51:19 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 11:51:19 App\Jobs\incoming ......................... 19.92ms DONE
+  2026-06-18 11:51:19 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 11:51:19 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 11:51:20 App\Jobs\STKRequest ...................... 874.59ms DONE
+  2026-06-18 11:51:20 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 11:51:20 App\Jobs\incoming ......................... 28.69ms DONE
+  2026-06-18 11:51:20 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 11:51:21 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 11:51:21 App\Jobs\STKRequest ...................... 956.06ms DONE
+  2026-06-18 11:51:21 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 11:51:21 App\Jobs\incoming ......................... 42.81ms DONE
+  2026-06-18 11:51:21 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 11:51:23 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 11:51:23 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 11:51:23 App\Jobs\SafResponse ...................... 25.21ms DONE
+  2026-06-18 11:51:25 App\Jobs\STKRequest ............................ 7s DONE
+  2026-06-18 11:51:26 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 11:51:26 App\Jobs\SafResponse ..................... 106.79ms DONE
+  2026-06-18 11:51:27 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 11:51:27 App\Jobs\SafResponse ...................... 31.18ms DONE
+  2026-06-18 11:51:29 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 11:51:29 App\Jobs\SafResponse ...................... 19.03ms DONE
+  2026-06-18 11:51:29 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 11:51:29 App\Jobs\SafResponse ...................... 43.19ms DONE
+  2026-06-18 11:51:33 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 11:51:33 App\Jobs\SafResponse ...................... 34.70ms DONE
+  2026-06-18 11:51:33 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 11:51:33 App\Jobs\incoming ......................... 91.59ms DONE
+  2026-06-18 11:51:33 App\Jobs\OutgoingMessage ....................... RUNNING
+  2026-06-18 11:51:33 App\Jobs\OutgoingMessage .................. 74.87ms DONE
+  2026-06-18 11:51:34 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 11:51:34 App\Jobs\incoming ......................... 27.76ms DONE
+  2026-06-18 11:51:34 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 11:51:34 App\Jobs\SafResponse ...................... 23.30ms DONE
+  2026-06-18 11:51:34 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 11:51:35 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 11:51:35 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 11:51:35 App\Jobs\incoming ......................... 22.41ms DONE
+  2026-06-18 11:51:36 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 11:51:38 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 11:51:38 App\Jobs\SafResponse ...................... 34.87ms DONE
+  2026-06-18 11:51:38 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 11:51:38 App\Jobs\SafResponse ...................... 28.46ms DONE
+  2026-06-18 11:51:38 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 11:51:38 App\Jobs\incoming ......................... 63.33ms DONE
+  2026-06-18 11:51:38 App\Jobs\OutgoingMessage ....................... RUNNING
+  2026-06-18 11:51:38 App\Jobs\OutgoingMessage .................. 53.10ms DONE
+  2026-06-18 11:51:39 App\Jobs\STKRequest ............................ 3s DONE
+  2026-06-18 11:51:41 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 11:51:41 App\Jobs\SafResponse ...................... 19.06ms DONE
+  2026-06-18 11:51:47 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 11:51:47 App\Jobs\SafResponse ...................... 26.00ms DONE
+  2026-06-18 11:51:50 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 11:51:50 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 11:51:50 App\Jobs\SafResponse ...................... 48.94ms DONE
+  2026-06-18 11:51:50 App\Jobs\SafResponse ...................... 43.37ms DONE
+  2026-06-18 11:51:56 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 11:51:57 App\Jobs\SafResponse ...................... 95.08ms DONE
+  2026-06-18 11:52:06 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 11:52:06 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 11:52:06 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 11:52:06 App\Jobs\incoming ........................ 111.44ms DONE
+  2026-06-18 11:52:06 App\Jobs\incoming ......................... 95.50ms DONE
+  2026-06-18 11:52:06 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 11:52:07 App\Jobs\STKRequest ...................... 886.22ms DONE
+  2026-06-18 11:52:07 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 11:52:18 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 11:52:18 App\Jobs\incoming ......................... 33.88ms DONE
+  2026-06-18 11:52:18 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 11:52:19 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 11:52:19 App\Jobs\incoming ......................... 20.21ms DONE
+  2026-06-18 11:52:19 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 11:52:19 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 11:52:19 App\Jobs\incoming ......................... 53.57ms DONE
+  2026-06-18 11:52:19 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 11:52:19 App\Jobs\STKRequest ...................... 912.31ms DONE
+  2026-06-18 11:52:19 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 11:52:20 App\Jobs\incoming ......................... 39.45ms DONE
+  2026-06-18 11:52:20 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 11:52:20 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 11:52:21 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 11:52:21 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 11:52:21 App\Jobs\SafResponse ...................... 20.59ms DONE
+  2026-06-18 11:52:21 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 11:52:21 App\Jobs\incoming ......................... 18.85ms DONE
+  2026-06-18 11:52:21 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 11:52:23 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 11:52:23 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 11:52:23 App\Jobs\SafResponse ...................... 19.58ms DONE
+  2026-06-18 11:52:23 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 11:52:23 App\Jobs\incoming ......................... 25.92ms DONE
+  2026-06-18 11:52:23 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 11:52:23 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 11:52:23 App\Jobs\incoming ......................... 40.06ms DONE
+  2026-06-18 11:52:23 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 11:52:24 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 11:52:24 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 11:52:24 App\Jobs\incoming ......................... 47.81ms DONE
+  2026-06-18 11:52:24 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 11:52:24 App\Jobs\incoming ......................... 38.13ms DONE
+  2026-06-18 11:52:24 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 11:52:24 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 11:52:24 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 11:52:25 App\Jobs\STKRequest ............................ 6s DONE
+  2026-06-18 11:52:25 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 11:52:25 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 11:52:28 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 11:52:28 App\Jobs\incoming ......................... 60.75ms DONE
+  2026-06-18 11:52:28 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 11:52:28 App\Jobs\SafResponse ...................... 21.12ms DONE
+  2026-06-18 11:52:28 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 11:52:28 App\Jobs\incoming ......................... 36.00ms DONE
+  2026-06-18 11:52:28 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 11:52:28 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 11:52:30 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 11:52:30 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 11:52:32 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 11:52:32 App\Jobs\SafResponse ...................... 32.58ms DONE
+  2026-06-18 11:52:33 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 11:52:33 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 11:52:33 App\Jobs\SafResponse ......................  2026-06-18 11:52:33 App\Jobs\incoming ......................... 43.95ms DONE
+ 38.61ms DONE
+  2026-06-18 11:52:33 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 11:52:33 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 11:52:33 App\Jobs\SafResponse ...................... 64.41ms DONE
+  2026-06-18 11:52:34 App\Jobs\STKRequest ...................... 955.61ms DONE
+  2026-06-18 11:52:35 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 11:52:35 App\Jobs\incoming ......................... 32.60ms DONE
+  2026-06-18 11:52:35 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 11:52:36 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 11:52:36 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 11:52:36 App\Jobs\SafResponse ...................... 18.24ms DONE
+  2026-06-18 11:52:37 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 11:52:37 App\Jobs\incoming ......................... 25.43ms DONE
+  2026-06-18 11:52:37 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 11:52:38 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 11:52:38 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 11:52:38 App\Jobs\incoming ......................... 39.44ms DONE
+  2026-06-18 11:52:38 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 11:52:38 App\Jobs\incoming ......................... 17.32ms DONE
+  2026-06-18 11:52:38 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 11:52:39 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 11:52:41 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 11:52:41 App\Jobs\incoming ......................... 41.12ms DONE
+  2026-06-18 11:52:41 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 11:52:41 App\Jobs\SafResponse ...................... 18.53ms DONE
+  2026-06-18 11:52:41 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 11:52:45 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 11:52:45 App\Jobs\SafResponse ...................... 59.55ms DONE
+  2026-06-18 11:52:45 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 11:52:45 App\Jobs\SafResponse ...................... 53.06ms DONE
+  2026-06-18 11:52:45 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 11:52:45 App\Jobs\STKRequest ............................ 6s DONE
+  2026-06-18 11:52:45 App\Jobs\incoming ......................... 65.13ms DONE
+  2026-06-18 11:52:45 App\Jobs\OutgoingMessage ....................... RUNNING
+  2026-06-18 11:52:45 App\Jobs\OutgoingMessage .................. 81.06ms DONE
+  2026-06-18 11:52:47 App\Jobs\STKRequest ............................ 5s DONE
+  2026-06-18 11:52:47 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 11:52:47 App\Jobs\SafResponse ...................... 18.01ms DONE
+  2026-06-18 11:52:47 App\Jobs\STKRequest ............................ 9s DONE
+  2026-06-18 11:52:48 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 11:52:48 App\Jobs\SafResponse ...................... 31.36ms DONE
+  2026-06-18 11:52:48 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 11:52:48 App\Jobs\incoming ......................... 29.27ms DONE
+  2026-06-18 11:52:48 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 11:52:50 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 11:52:50 App\Jobs\incoming ......................... 30.24ms DONE
+  2026-06-18 11:52:50 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 11:52:51 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 11:52:51 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 11:52:51 App\Jobs\SafResponse ...................... 13.13ms DONE
+  2026-06-18 11:52:53 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 11:52:53 App\Jobs\incoming ......................... 32.55ms DONE
+  2026-06-18 11:52:53 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 11:52:53 App\Jobs\SafResponse ...................... 12.50ms DONE
+  2026-06-18 11:52:53 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 11:52:54 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 11:52:55 App\Jobs\incoming ......................... 63.45ms DONE
+  2026-06-18 11:52:55 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 11:52:55 App\Jobs\STKRequest ............................ 6s DONE
+  2026-06-18 11:52:55 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 11:52:55 App\Jobs\SafResponse ...................... 17.40ms DONE
+  2026-06-18 11:52:55 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 11:52:58 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 11:52:58 App\Jobs\SafResponse ...................... 44.23ms DONE
+  2026-06-18 11:53:00 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 11:53:00 App\Jobs\SafResponse ..................... 100.65ms DONE
+  2026-06-18 11:53:01 App\Jobs\STKRequest ............................ 6s DONE
+  2026-06-18 11:53:03 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 11:53:04 App\Jobs\SafResponse ...................... 32.28ms DONE
+  2026-06-18 11:53:10 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 11:53:10 App\Jobs\SafResponse ...................... 16.72ms DONE
+  2026-06-18 11:53:10 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 11:53:10 App\Jobs\SafResponse ...................... 59.71ms DONE
+  2026-06-18 11:53:10 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 11:53:10 App\Jobs\incoming ......................... 34.87ms DONE
+  2026-06-18 11:53:10 App\Jobs\OutgoingMessage ....................... RUNNING
+  2026-06-18 11:53:11 App\Jobs\OutgoingMessage .................. 98.71ms DONE
+  2026-06-18 11:53:13 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 11:53:13 App\Jobs\incoming ......................... 28.22ms DONE
+  2026-06-18 11:53:13 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 11:53:14 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 11:53:26 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 11:53:26 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 11:53:26 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 11:53:26 App\Jobs\SafResponse ...................... 50.12ms DONE
+  2026-06-18 11:53:26 App\Jobs\SafResponse ...................... 31.29ms DONE
+  2026-06-18 11:53:26 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 11:53:26 App\Jobs\incoming ......................... 66.40ms DONE
+  2026-06-18 11:53:26 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 11:53:26 App\Jobs\STKRequest ............................  2026-06-18 11:53:26 App\Jobs\incoming ......................... RUNNING
+ 73.93ms DONE
+  2026-06-18 11:53:27 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 11:53:30 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 11:53:30 App\Jobs\SafResponse ...................... 36.13ms DONE
+  2026-06-18 11:53:32 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 11:53:32 App\Jobs\incoming ......................... 36.47ms DONE
+  2026-06-18 11:53:32 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 11:53:33 App\Jobs\STKRequest ...................... 973.98ms DONE
+  2026-06-18 11:53:35 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 11:53:35 App\Jobs\incoming ......................... 68.98ms DONE
+  2026-06-18 11:53:35 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 11:53:36 App\Jobs\STKRequest ...................... 822.75ms DONE
+  2026-06-18 11:53:36 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 11:53:36 App\Jobs\incoming ......................... 29.23ms DONE
+  2026-06-18 11:53:36 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 11:53:36 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 11:53:36 App\Jobs\incoming ......................... 73.70ms DONE
+  2026-06-18 11:53:36 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 11:53:36 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 11:53:36 App\Jobs\SafResponse ...................... 26.99ms DONE
+  2026-06-18 11:53:37 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 11:53:37 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 11:53:37 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 11:53:37 App\Jobs\incoming ......................... 19.79ms DONE
+  2026-06-18 11:53:37 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 11:53:38 App\Jobs\STKRequest ........................... 11s DONE
+  2026-06-18 11:53:38 App\Jobs\STKRequest ...................... 962.67ms DONE
+  2026-06-18 11:53:40 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 11:53:40 App\Jobs\SafResponse ...................... 20.45ms DONE
+  2026-06-18 11:53:43 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 11:53:43 App\Jobs\SafResponse ...................... 61.29ms DONE
+  2026-06-18 11:53:43 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 11:53:43 App\Jobs\SafResponse ...................... 20.57ms DONE
+  2026-06-18 11:53:43 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 11:53:43 App\Jobs\SafResponse ...................... 39.06ms DONE
+  2026-06-18 11:53:43 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 11:53:43 App\Jobs\incoming ........................ 148.38ms DONE
+  2026-06-18 11:53:43 App\Jobs\OutgoingMessage ....................... RUNNING
+  2026-06-18 11:53:43 App\Jobs\OutgoingMessage .................. 54.31ms DONE
+  2026-06-18 11:53:47 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 11:53:47 App\Jobs\incoming ......................... 29.54ms DONE
+  2026-06-18 11:53:47 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 11:53:58 App\Jobs\STKRequest ........................... 10s DONE
+  2026-06-18 11:54:04 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 11:54:04 App\Jobs\incoming ........................ 157.97ms DONE
+  2026-06-18 11:54:04 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 11:54:04 App\Jobs\incoming ......................... 21.45ms DONE
+  2026-06-18 11:54:04 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 11:54:04 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 11:54:06 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 11:54:06 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 11:54:06 App\Jobs\SafResponse ...................... 20.45ms DONE
+  2026-06-18 11:54:06 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 11:54:06 App\Jobs\SafResponse ...................... 34.35ms DONE
+  2026-06-18 11:54:06 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 11:54:06 App\Jobs\SafResponse ...................... 18.55ms DONE
+  2026-06-18 11:54:10 App\Jobs\STKRequest ............................ 6s DONE
+  2026-06-18 11:54:10 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 11:54:11 App\Jobs\SafResponse ...................... 11.44ms DONE
+  2026-06-18 11:54:17 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 11:54:17 App\Jobs\SafResponse ...................... 13.43ms DONE
+  2026-06-18 11:54:26 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 11:54:26 App\Jobs\incoming ......................... 33.59ms DONE
+  2026-06-18 11:54:26 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 11:54:27 App\Jobs\STKRequest ...................... 905.46ms DONE
+  2026-06-18 11:54:27 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 11:54:27 App\Jobs\SafResponse ...................... 18.78ms DONE
+  2026-06-18 11:54:32 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 11:54:32 App\Jobs\incoming ......................... 47.00ms DONE
+  2026-06-18 11:54:32 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 11:54:33 App\Jobs\STKRequest ...................... 853.59ms DONE
+  2026-06-18 11:54:47 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 11:54:47 App\Jobs\SafResponse ...................... 48.23ms DONE
+  2026-06-18 11:54:47 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 11:54:47 App\Jobs\incoming ......................... 79.75ms DONE
+  2026-06-18 11:54:47 App\Jobs\OutgoingMessage ....................... RUNNING
+  2026-06-18 11:54:47 App\Jobs\OutgoingMessage .................. 51.01ms DONE
+  2026-06-18 11:54:56 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 11:54:56 App\Jobs\SafResponse ...................... 23.91ms DONE
+  2026-06-18 11:54:58 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 11:54:58 App\Jobs\incoming ......................... 39.69ms DONE
+  2026-06-18 11:54:58 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 11:54:59 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 11:55:26 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 11:55:26 App\Jobs\incoming ......................... 20.04ms DONE
+  2026-06-18 11:55:26 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 11:55:27 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 11:55:27 App\Jobs\SafResponse ...................... 31.76ms DONE
+  2026-06-18 11:55:29 App\Jobs\STKRequest ............................ 2s DONE
+  2026-06-18 11:55:44 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 11:55:44 App\Jobs\incoming ......................... 14.22ms DONE
+  2026-06-18 11:55:44 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 11:55:45 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 11:55:46 App\Jobs\incoming ......................... 47.29ms DONE
+  2026-06-18 11:55:46 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 11:55:46 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 11:55:47 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 11:55:50 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 11:55:50 App\Jobs\SafResponse ...................... 26.35ms DONE
+  2026-06-18 11:55:53 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 11:55:53 App\Jobs\incoming ......................... 18.20ms DONE
+  2026-06-18 11:55:53 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 11:55:53 App\Jobs\incoming ......................... 14.87ms DONE
+  2026-06-18 11:55:53 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 11:55:54 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 11:55:55 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 11:55:58 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 11:55:58 App\Jobs\SafResponse ...................... 55.15ms DONE
+  2026-06-18 11:55:58 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 11:55:58 App\Jobs\SafResponse ..................... 185.91ms DONE
+  2026-06-18 11:55:58 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 11:55:58 App\Jobs\incoming ........................ 289.81ms DONE
+  2026-06-18 11:55:58 App\Jobs\OutgoingMessage ....................... RUNNING
+  2026-06-18 11:55:59 App\Jobs\OutgoingMessage .................. 98.68ms DONE
+  2026-06-18 11:56:05 App\Jobs\STKRequest ........................... 11s DONE
+  2026-06-18 11:56:13 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 11:56:13 App\Jobs\incoming ......................... 55.85ms DONE
+  2026-06-18 11:56:14 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 11:56:14 App\Jobs\STKRequest ...................... 895.38ms DONE
+  2026-06-18 11:56:17 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 11:56:17 App\Jobs\SafResponse ...................... 40.66ms DONE
+  2026-06-18 11:56:23 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 11:56:23 App\Jobs\SafResponse ...................... 17.30ms DONE
+  2026-06-18 11:56:31 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 11:56:31 App\Jobs\incoming ......................... 42.87ms DONE
+  2026-06-18 11:56:31 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 11:56:32 App\Jobs\STKRequest ...................... 940.23ms DONE
+  2026-06-18 11:56:41 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 11:56:41 App\Jobs\SafResponse ...................... 17.89ms DONE
+  2026-06-18 11:56:47 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 11:56:47 App\Jobs\incoming ......................... 21.35ms DONE
+  2026-06-18 11:56:47 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 11:56:48 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 11:56:50 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 11:56:50 App\Jobs\incoming ......................... 33.41ms DONE
+  2026-06-18 11:56:50 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 11:56:51 App\Jobs\STKRequest ...................... 886.49ms DONE
+  2026-06-18 11:57:01 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 11:57:01 App\Jobs\SafResponse ...................... 92.76ms DONE
+  2026-06-18 11:57:01 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 11:57:01 App\Jobs\SafResponse ..................... 226.64ms DONE
+  2026-06-18 11:57:02 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 11:57:02 App\Jobs\SafResponse ...................... 83.08ms DONE
+  2026-06-18 11:57:02 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 11:57:02 App\Jobs\incoming ......................... 50.07ms DONE
+  2026-06-18 11:57:02 App\Jobs\OutgoingMessage ....................... RUNNING
+  2026-06-18 11:57:02 App\Jobs\OutgoingMessage .................. 62.12ms DONE
+  2026-06-18 11:57:10 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 11:57:10 App\Jobs\incoming ......................... 23.00ms DONE
+  2026-06-18 11:57:10 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 11:57:12 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 11:57:27 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 11:57:27 App\Jobs\incoming ......................... 22.81ms DONE
+  2026-06-18 11:57:27 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 11:57:28 App\Jobs\STKRequest ...................... 923.51ms DONE
+  2026-06-18 11:57:36 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 11:57:36 App\Jobs\SafResponse ...................... 16.97ms DONE
+  2026-06-18 11:57:57 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 11:57:57 App\Jobs\SafResponse ...................... 28.31ms DONE
+  2026-06-18 11:58:12 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 11:58:12 App\Jobs\incoming ......................... 41.84ms DONE
+  2026-06-18 11:58:12 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 11:58:14 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 11:58:24 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 11:58:24 App\Jobs\SafResponse ...................... 33.78ms DONE
+  2026-06-18 11:58:24 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 11:58:24 App\Jobs\incoming ......................... 51.45ms DONE
+  2026-06-18 11:58:24 App\Jobs\OutgoingMessage ....................... RUNNING
+  2026-06-18 11:58:25 App\Jobs\OutgoingMessage .................. 59.82ms DONE
+  2026-06-18 11:58:32 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 11:58:32 App\Jobs\incoming ......................... 42.77ms DONE
+  2026-06-18 11:58:32 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 11:58:33 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 11:58:48 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 11:58:48 App\Jobs\SafResponse ...................... 35.49ms DONE
+  2026-06-18 11:58:49 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 11:58:49 App\Jobs\incoming ......................... 59.30ms DONE
+  2026-06-18 11:58:49 App\Jobs\OutgoingMessage ....................... RUNNING
+  2026-06-18 11:58:49 App\Jobs\OutgoingMessage ................. 100.23ms DONE
+  2026-06-18 12:09:23 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 12:09:23 App\Jobs\incoming ......................... 56.03ms DONE
+  2026-06-18 12:09:23 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 12:09:29 App\Jobs\STKRequest ............................ 5s DONE
+  2026-06-18 12:09:53 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 12:09:53 App\Jobs\SafResponse ...................... 43.67ms DONE
+  2026-06-18 12:09:53 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 12:09:53 App\Jobs\incoming ........................ 130.43ms DONE
+  2026-06-18 12:09:53 App\Jobs\OutgoingMessage ....................... RUNNING
+  2026-06-18 12:09:54 App\Jobs\OutgoingMessage ................. 283.29ms DONE
+  2026-06-18 12:12:37 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 12:12:37 App\Jobs\incoming ......................... 32.79ms DONE
+  2026-06-18 12:12:37 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 12:12:38 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 12:12:58 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 12:12:58 App\Jobs\SafResponse ...................... 64.49ms DONE
+  2026-06-18 12:12:58 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 12:12:58 App\Jobs\incoming ......................... 81.31ms DONE
+  2026-06-18 12:12:58 App\Jobs\OutgoingMessage ....................... RUNNING
+  2026-06-18 12:12:59 App\Jobs\OutgoingMessage ................. 269.99ms DONE
+  2026-06-18 12:15:36 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 12:15:36 App\Jobs\incoming ......................... 22.09ms DONE
+  2026-06-18 12:15:36 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 12:15:37 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 12:15:41 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 12:15:41 App\Jobs\SafResponse ...................... 21.18ms DONE
+  2026-06-18 12:16:45 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 12:16:45 App\Jobs\incoming ......................... 17.15ms DONE
+  2026-06-18 12:16:45 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 12:16:46 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 12:17:06 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 12:17:06 App\Jobs\SafResponse ...................... 80.40ms DONE
+  2026-06-18 12:17:07 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 12:17:08 App\Jobs\incoming .............................. 1s DONE
+  2026-06-18 12:17:08 App\Jobs\OutgoingMessage ....................... RUNNING
+  2026-06-18 12:17:08 App\Jobs\OutgoingMessage ................. 361.08ms DONE
+  2026-06-18 12:19:54 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 12:19:54 App\Jobs\incoming ......................... 48.35ms DONE
+  2026-06-18 12:19:54 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 12:19:55 App\Jobs\STKRequest ...................... 946.26ms DONE
+  2026-06-18 12:20:17 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 12:20:18 App\Jobs\SafResponse ...................... 61.68ms DONE
+  2026-06-18 12:20:18 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 12:20:18 App\Jobs\incoming ........................ 102.80ms DONE
+  2026-06-18 12:20:18 App\Jobs\OutgoingMessage ....................... RUNNING
+  2026-06-18 12:20:18 App\Jobs\OutgoingMessage ................. 318.32ms DONE
+  2026-06-18 12:21:37 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 12:21:37 App\Jobs\incoming ......................... 53.44ms DONE
+  2026-06-18 12:21:37 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 12:21:38 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 12:22:06 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 12:22:06 App\Jobs\SafResponse ...................... 47.62ms DONE
+  2026-06-18 12:35:14 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 12:35:14 App\Jobs\incoming ......................... 64.65ms DONE
+  2026-06-18 12:35:14 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 12:35:15 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 12:35:38 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 12:35:38 App\Jobs\SafResponse ...................... 34.68ms DONE
+  2026-06-18 12:53:04 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 12:53:04 App\Jobs\incoming ......................... 61.18ms DONE
+  2026-06-18 12:53:04 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 12:53:06 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 12:53:06 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 12:53:06 App\Jobs\incoming ......................... 28.42ms DONE
+  2026-06-18 12:53:06 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 12:53:07 App\Jobs\STKRequest ...................... 861.50ms DONE
+  2026-06-18 12:53:07 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 12:53:07 App\Jobs\incoming ......................... 29.86ms DONE
+  2026-06-18 12:53:07 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 12:53:08 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 12:53:16 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 12:53:16 App\Jobs\SafResponse ...................... 80.75ms DONE
+  2026-06-18 12:53:31 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 12:53:31 App\Jobs\SafResponse ...................... 22.52ms DONE
+  2026-06-18 12:53:37 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 12:53:37 App\Jobs\SafResponse ...................... 34.36ms DONE
+  2026-06-18 12:53:46 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 12:53:46 App\Jobs\incoming ......................... 36.94ms DONE
+  2026-06-18 12:53:46 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 12:53:47 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 12:54:11 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 12:54:11 App\Jobs\incoming ......................... 33.75ms DONE
+  2026-06-18 12:54:11 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 12:54:12 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 12:54:15 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 12:54:15 App\Jobs\SafResponse ...................... 87.65ms DONE
+  2026-06-18 12:54:17 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 12:54:17 App\Jobs\SafResponse ...................... 21.14ms DONE
+  2026-06-18 12:54:18 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 12:54:18 App\Jobs\incoming ......................... 16.41ms DONE
+  2026-06-18 12:54:18 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 12:54:19 App\Jobs\STKRequest ...................... 936.56ms DONE
+  2026-06-18 12:54:22 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 12:54:22 App\Jobs\incoming ......................... 29.66ms DONE
+  2026-06-18 12:54:22 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 12:54:23 App\Jobs\STKRequest ...................... 856.78ms DONE
+  2026-06-18 12:54:27 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 12:54:27 App\Jobs\SafResponse ...................... 17.09ms DONE
+  2026-06-18 12:54:48 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 12:54:48 App\Jobs\SafResponse ...................... 62.83ms DONE
+  2026-06-18 12:55:03 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 12:55:03 App\Jobs\incoming ......................... 45.84ms DONE
+  2026-06-18 12:55:03 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 12:55:05 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 12:55:26 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 12:55:26 App\Jobs\SafResponse ...................... 25.83ms DONE
+  2026-06-18 12:55:26 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 12:55:26 App\Jobs\incoming ........................ 271.65ms DONE
+  2026-06-18 12:55:26 App\Jobs\OutgoingMessage ....................... RUNNING
+  2026-06-18 12:55:27 App\Jobs\OutgoingMessage ................. 326.25ms DONE
+  2026-06-18 12:56:09 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 12:56:09 App\Jobs\incoming ......................... 26.98ms DONE
+  2026-06-18 12:56:09 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 12:56:11 App\Jobs\STKRequest ............................ 2s DONE
+  2026-06-18 12:56:40 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 12:56:40 App\Jobs\SafResponse ...................... 66.42ms DONE
+  2026-06-18 13:07:26 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 13:07:26 App\Jobs\incoming ......................... 23.87ms DONE
+  2026-06-18 13:07:26 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 13:07:28 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 13:07:43 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 13:07:43 App\Jobs\SafResponse ...................... 47.25ms DONE
+  2026-06-18 13:45:44 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 13:45:45 App\Jobs\incoming ........................ 296.20ms DONE
+  2026-06-18 13:45:45 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 13:45:46 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 13:46:07 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 13:46:07 App\Jobs\SafResponse ...................... 25.23ms DONE
+  2026-06-18 13:58:25 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 13:58:25 App\Jobs\incoming ......................... 29.78ms DONE
+  2026-06-18 13:58:25 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 13:58:28 App\Jobs\STKRequest ............................ 3s DONE
+  2026-06-18 13:58:32 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 13:58:32 App\Jobs\SafResponse ...................... 20.85ms DONE
+  2026-06-18 14:04:45 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 14:04:45 App\Jobs\incoming ......................... 22.49ms DONE
+  2026-06-18 14:04:45 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 14:04:46 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 14:05:13 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 14:05:13 App\Jobs\SafResponse ...................... 17.43ms DONE
+  2026-06-18 14:13:58 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 14:13:58 App\Jobs\incoming ......................... 37.20ms DONE
+  2026-06-18 14:13:58 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 14:13:59 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 14:14:03 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 14:14:03 App\Jobs\SafResponse ...................... 20.02ms DONE
+  2026-06-18 14:14:53 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 14:14:53 App\Jobs\incoming ......................... 28.17ms DONE
+  2026-06-18 14:14:53 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 14:14:54 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 14:14:59 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 14:14:59 App\Jobs\SafResponse ...................... 20.41ms DONE
+  2026-06-18 14:20:31 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 14:20:31 App\Jobs\incoming ......................... 36.83ms DONE
+  2026-06-18 14:20:32 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 14:20:33 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 14:20:38 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 14:20:38 App\Jobs\SafResponse ...................... 60.52ms DONE
+  2026-06-18 14:31:36 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 14:31:36 App\Jobs\incoming ......................... 50.44ms DONE
+  2026-06-18 14:31:36 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 14:31:42 App\Jobs\STKRequest ............................ 6s DONE
+  2026-06-18 14:32:00 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 14:32:00 App\Jobs\SafResponse ...................... 16.93ms DONE
+  2026-06-18 15:02:20 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 15:02:20 App\Jobs\incoming ......................... 72.29ms DONE
+  2026-06-18 15:02:20 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 15:02:23 App\Jobs\STKRequest ............................ 2s DONE
+  2026-06-18 15:02:26 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 15:02:26 App\Jobs\SafResponse ...................... 13.55ms DONE
+  2026-06-18 15:16:30 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 15:16:30 App\Jobs\incoming ......................... 25.08ms DONE
+  2026-06-18 15:16:30 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 15:16:37 App\Jobs\STKRequest ............................ 6s DONE
+  2026-06-18 15:16:55 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 15:16:55 App\Jobs\SafResponse ...................... 27.98ms DONE
+  2026-06-18 15:16:55 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 15:16:55 App\Jobs\incoming ......................... 54.89ms DONE
+  2026-06-18 15:16:55 App\Jobs\OutgoingMessage ....................... RUNNING
+  2026-06-18 15:16:55 App\Jobs\OutgoingMessage ................. 282.34ms DONE
+  2026-06-18 15:31:46 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 15:31:46 App\Jobs\incoming ......................... 42.46ms DONE
+  2026-06-18 15:31:46 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 15:31:47 App\Jobs\STKRequest ...................... 936.28ms DONE
+  2026-06-18 15:32:07 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 15:32:07 App\Jobs\SafResponse ...................... 36.94ms DONE
+  2026-06-18 15:32:07 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 15:32:07 App\Jobs\incoming ......................... 65.54ms DONE
+  2026-06-18 15:32:07 App\Jobs\OutgoingMessage ....................... RUNNING
+  2026-06-18 15:32:08 App\Jobs\OutgoingMessage ................. 300.33ms DONE
+  2026-06-18 15:32:08 App\Jobs\B2CPayments ........................... RUNNING
+  2026-06-18 15:32:13 App\Jobs\B2CPayments ........................... 5s FAIL
+  2026-06-18 15:32:13 App\Jobs\B2CPayments ........................... RUNNING
+  2026-06-18 15:32:18 App\Jobs\B2CPayments ........................... 4s FAIL
+  2026-06-18 15:32:18 App\Jobs\B2CPayments ........................... RUNNING
+  2026-06-18 15:32:23 App\Jobs\B2CPayments ........................... 4s FAIL
+  2026-06-18 15:37:57 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 15:37:57 App\Jobs\incoming ......................... 28.93ms DONE
+  2026-06-18 15:37:57 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 15:37:57 App\Jobs\STKRequest ...................... 861.60ms DONE
+  2026-06-18 15:38:27 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 15:38:27 App\Jobs\SafResponse ...................... 14.52ms DONE
+  2026-06-18 15:39:04 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 15:39:04 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 15:39:04 App\Jobs\incoming ......................... 59.56ms DONE
+  2026-06-18 15:39:05 App\Jobs\STKRequest ...................... 859.41ms DONE
+  2026-06-18 15:39:25 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 15:39:25 App\Jobs\SafResponse ...................... 36.65ms DONE
+  2026-06-18 15:39:25 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 15:39:25 App\Jobs\incoming ......................... 61.15ms DONE
+  2026-06-18 15:39:25 App\Jobs\OutgoingMessage ....................... RUNNING
+  2026-06-18 15:39:25 App\Jobs\OutgoingMessage ................. 301.21ms DONE
+  2026-06-18 15:50:17 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 15:50:17 App\Jobs\incoming ......................... 42.55ms DONE
+  2026-06-18 15:50:17 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 15:50:18 App\Jobs\STKRequest ...................... 947.06ms DONE
+  2026-06-18 15:50:23 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 15:50:23 App\Jobs\SafResponse ...................... 15.21ms DONE
+  2026-06-18 17:19:34 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 17:19:34 App\Jobs\incoming ......................... 38.82ms DONE
+  2026-06-18 17:19:34 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 17:19:36 App\Jobs\STKRequest ............................ 2s DONE
+  2026-06-18 17:19:54 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 17:19:54 App\Jobs\SafResponse ...................... 33.84ms DONE
+  2026-06-18 17:20:51 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 17:20:51 App\Jobs\incoming ......................... 15.46ms DONE
+  2026-06-18 17:20:51 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 17:20:53 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 17:21:00 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 17:21:01 App\Jobs\incoming ......................... 94.27ms DONE
+  2026-06-18 17:21:01 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 17:21:02 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 17:21:07 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 17:21:07 App\Jobs\SafResponse ...................... 99.69ms DONE
+  2026-06-18 17:21:13 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 17:21:13 App\Jobs\incoming ......................... 18.79ms DONE
+  2026-06-18 17:21:13 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 17:21:14 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 17:21:14 App\Jobs\SafResponse ...................... 44.43ms DONE
+  2026-06-18 17:21:15 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 17:21:40 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 17:21:40 App\Jobs\SafResponse ...................... 14.91ms DONE
+  2026-06-18 17:22:11 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 17:22:11 App\Jobs\incoming ........................ 207.11ms DONE
+  2026-06-18 17:22:11 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 17:22:12 App\Jobs\STKRequest ...................... 922.42ms DONE
+  2026-06-18 17:22:14 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 17:22:15 App\Jobs\incoming ......................... 56.76ms DONE
+  2026-06-18 17:22:15 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 17:22:21 App\Jobs\STKRequest ............................ 6s DONE
+  2026-06-18 17:22:30 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 17:22:30 App\Jobs\SafResponse ...................... 22.15ms DONE
+  2026-06-18 17:22:39 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 17:22:39 App\Jobs\SafResponse ...................... 29.52ms DONE
+  2026-06-18 17:22:39 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 17:22:39 App\Jobs\incoming ......................... 33.96ms DONE
+  2026-06-18 17:22:39 App\Jobs\OutgoingMessage ....................... RUNNING
+  2026-06-18 17:22:39 App\Jobs\OutgoingMessage .................. 90.72ms DONE
+  2026-06-18 17:22:54 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 17:22:54 App\Jobs\incoming ......................... 43.04ms DONE
+  2026-06-18 17:22:54 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 17:22:54 App\Jobs\incoming ......................... 18.46ms DONE
+  2026-06-18 17:22:54 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 17:22:54 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 17:22:56 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 17:22:56 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 17:23:14 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 17:23:14 App\Jobs\SafResponse ...................... 16.20ms DONE
+  2026-06-18 17:23:25 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 17:23:25 App\Jobs\SafResponse ...................... 47.12ms DONE
+  2026-06-18 17:24:19 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 17:24:19 App\Jobs\incoming ......................... 83.77ms DONE
+  2026-06-18 17:24:19 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 17:24:21 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 17:24:48 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 17:24:48 App\Jobs\SafResponse ...................... 42.64ms DONE
+  2026-06-18 17:27:52 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 17:27:52 App\Jobs\incoming ......................... 41.01ms DONE
+  2026-06-18 17:27:52 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 17:27:53 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 17:27:57 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 17:27:57 App\Jobs\SafResponse ...................... 13.05ms DONE
+  2026-06-18 17:37:06 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 17:37:06 App\Jobs\incoming ......................... 33.01ms DONE
+  2026-06-18 17:37:06 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 17:37:07 App\Jobs\STKRequest ...................... 972.77ms DONE
+  2026-06-18 17:37:15 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 17:37:15 App\Jobs\SafResponse ....................... 9.87ms DONE
+  2026-06-18 17:43:36 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 17:43:36 App\Jobs\incoming ......................... 17.45ms DONE
+  2026-06-18 17:43:36 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 17:43:37 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 17:44:00 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 17:44:00 App\Jobs\SafResponse ...................... 35.10ms DONE
+  2026-06-18 18:21:46 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 18:21:46 App\Jobs\incoming ......................... 26.11ms DONE
+  2026-06-18 18:21:46 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 18:21:49 App\Jobs\STKRequest ............................ 2s DONE
+  2026-06-18 18:22:18 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 18:22:18 App\Jobs\SafResponse ...................... 14.69ms DONE
+  2026-06-18 18:31:39 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 18:31:39 App\Jobs\incoming ......................... 42.47ms DONE
+  2026-06-18 18:31:39 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 18:31:40 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 18:31:46 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 18:31:46 App\Jobs\SafResponse ...................... 33.30ms DONE
+  2026-06-18 18:47:02 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 18:47:02 App\Jobs\incoming ......................... 27.48ms DONE
+  2026-06-18 18:47:02 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 18:47:08 App\Jobs\STKRequest ............................ 6s DONE
+  2026-06-18 18:47:15 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 18:47:15 App\Jobs\SafResponse ...................... 34.26ms DONE
+  2026-06-18 19:06:54 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 19:06:54 App\Jobs\incoming ......................... 59.88ms DONE
+  2026-06-18 19:06:54 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 19:06:55 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 19:07:25 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 19:07:25 App\Jobs\SafResponse ...................... 25.76ms DONE
+  2026-06-18 19:12:59 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 19:12:59 App\Jobs\incoming ......................... 17.35ms DONE
+  2026-06-18 19:12:59 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 19:13:01 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 19:13:15 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 19:13:15 App\Jobs\SafResponse ...................... 23.85ms DONE
+  2026-06-18 20:07:49 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 20:07:49 App\Jobs\incoming ......................... 40.21ms DONE
+  2026-06-18 20:07:49 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 20:07:52 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 20:07:52 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 20:07:52 App\Jobs\incoming ......................... 60.97ms DONE
+  2026-06-18 20:07:54 App\Jobs\STKRequest ............................ 4s DONE
+  2026-06-18 20:07:54 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 20:08:00 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 20:08:00 App\Jobs\incoming ......................... 38.77ms DONE
+  2026-06-18 20:08:00 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 20:08:01 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 20:08:07 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 20:08:07 App\Jobs\SafResponse ...................... 18.75ms DONE
+  2026-06-18 20:08:22 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 20:08:22 App\Jobs\SafResponse ...................... 39.45ms DONE
+  2026-06-18 20:08:31 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 20:08:31 App\Jobs\SafResponse ...................... 15.92ms DONE
+  2026-06-18 20:08:33 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 20:08:33 App\Jobs\incoming ......................... 30.81ms DONE
+  2026-06-18 20:08:33 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 20:08:34 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 20:08:37 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 20:08:37 App\Jobs\SafResponse ...................... 14.62ms DONE
+  2026-06-18 20:09:22 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 20:09:22 App\Jobs\incoming ......................... 25.09ms DONE
+  2026-06-18 20:09:22 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 20:09:25 App\Jobs\STKRequest ............................ 2s DONE
+  2026-06-18 20:09:48 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 20:09:48 App\Jobs\SafResponse ...................... 14.31ms DONE
+  2026-06-18 20:10:22 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 20:10:22 App\Jobs\incoming ......................... 39.13ms DONE
+  2026-06-18 20:10:22 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 20:10:23 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 20:10:44 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 20:10:44 App\Jobs\incoming ......................... 36.01ms DONE
+  2026-06-18 20:10:44 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 20:10:47 App\Jobs\STKRequest ............................ 2s DONE
+  2026-06-18 20:10:53 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 20:10:53 App\Jobs\SafResponse ...................... 14.88ms DONE
+  2026-06-18 20:10:57 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 20:10:57 App\Jobs\SafResponse ...................... 44.19ms DONE
+  2026-06-18 20:26:38 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 20:26:38 App\Jobs\incoming ......................... 25.92ms DONE
+  2026-06-18 20:26:38 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 20:26:39 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 20:26:45 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 20:26:45 App\Jobs\SafResponse ...................... 42.68ms DONE
+  2026-06-18 20:28:05 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 20:28:05 App\Jobs\incoming ......................... 41.78ms DONE
+  2026-06-18 20:28:05 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 20:28:07 App\Jobs\STKRequest ............................ 2s DONE
+  2026-06-18 20:28:12 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 20:28:12 App\Jobs\incoming ......................... 46.64ms DONE
+  2026-06-18 20:28:12 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 20:28:14 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 20:28:28 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 20:28:28 App\Jobs\SafResponse ...................... 24.50ms DONE
+  2026-06-18 20:28:31 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 20:28:31 App\Jobs\SafResponse ...................... 17.36ms DONE
+  2026-06-18 20:28:37 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 20:28:37 App\Jobs\incoming ......................... 21.78ms DONE
+  2026-06-18 20:28:37 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 20:28:48 App\Jobs\STKRequest ........................... 11s DONE
+  2026-06-18 20:29:16 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 20:29:16 App\Jobs\SafResponse ...................... 54.12ms DONE
+  2026-06-18 20:29:41 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 20:29:41 App\Jobs\incoming ......................... 16.53ms DONE
+  2026-06-18 20:29:41 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 20:29:42 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 20:29:59 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 20:29:59 App\Jobs\SafResponse ...................... 39.43ms DONE
+  2026-06-18 20:30:33 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 20:30:33 App\Jobs\incoming ......................... 28.85ms DONE
+  2026-06-18 20:30:33 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 20:30:35 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 20:31:03 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 20:31:03 App\Jobs\SafResponse ...................... 27.24ms DONE
+  2026-06-18 20:32:54 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 20:32:54 App\Jobs\incoming ......................... 22.42ms DONE
+  2026-06-18 20:32:54 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 20:32:56 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 20:33:05 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 20:33:05 App\Jobs\SafResponse ...................... 25.85ms DONE
+  2026-06-18 20:33:26 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 20:33:26 App\Jobs\incoming ......................... 16.01ms DONE
+  2026-06-18 20:33:26 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 20:33:28 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 20:33:46 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 20:33:46 App\Jobs\SafResponse ..................... 131.68ms DONE
+  2026-06-18 20:34:09 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 20:34:09 App\Jobs\incoming ......................... 17.86ms DONE
+  2026-06-18 20:34:09 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 20:34:12 App\Jobs\STKRequest ............................ 2s DONE
+  2026-06-18 20:34:20 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 20:34:20 App\Jobs\SafResponse ...................... 20.63ms DONE
+  2026-06-18 20:36:11 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 20:36:11 App\Jobs\incoming ........................ 128.06ms DONE
+  2026-06-18 20:36:11 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 20:36:13 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 20:36:41 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 20:36:42 App\Jobs\SafResponse ...................... 26.93ms DONE
+  2026-06-18 20:40:55 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 20:40:55 App\Jobs\incoming ......................... 26.84ms DONE
+  2026-06-18 20:40:55 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 20:40:56 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 20:41:25 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 20:41:25 App\Jobs\SafResponse ...................... 28.63ms DONE
+  2026-06-18 20:43:30 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 20:43:30 App\Jobs\incoming ......................... 30.22ms DONE
+  2026-06-18 20:43:31 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 20:43:32 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 20:43:41 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 20:43:41 App\Jobs\SafResponse ...................... 13.36ms DONE
+  2026-06-18 20:47:30 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 20:47:30 App\Jobs\incoming ......................... 18.43ms DONE
+  2026-06-18 20:47:30 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 20:47:33 App\Jobs\STKRequest ............................ 2s DONE
+  2026-06-18 20:47:53 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 20:47:53 App\Jobs\SafResponse ...................... 32.03ms DONE
+  2026-06-18 20:47:53 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 20:47:53 App\Jobs\incoming ......................... 55.68ms DONE
+  2026-06-18 20:47:53 App\Jobs\OutgoingMessage ....................... RUNNING
+  2026-06-18 20:47:53 App\Jobs\OutgoingMessage ................. 268.32ms DONE
+  2026-06-18 20:50:49 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 20:50:49 App\Jobs\incoming ......................... 97.54ms DONE
+  2026-06-18 20:50:49 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 20:50:50 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 20:51:02 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 20:51:02 App\Jobs\SafResponse ...................... 49.36ms DONE
+  2026-06-18 20:51:02 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 20:51:02 App\Jobs\incoming ......................... 60.67ms DONE
+  2026-06-18 20:51:02 App\Jobs\OutgoingMessage ....................... RUNNING
+  2026-06-18 20:51:02 App\Jobs\OutgoingMessage ................. 282.43ms DONE
+  2026-06-18 20:52:03 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 20:52:03 App\Jobs\incoming ......................... 25.94ms DONE
+  2026-06-18 20:52:03 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 20:52:04 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 20:52:27 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 20:52:27 App\Jobs\SafResponse ..................... 136.45ms DONE
+  2026-06-18 20:52:27 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 20:52:28 App\Jobs\incoming ......................... 61.48ms DONE
+  2026-06-18 20:52:28 App\Jobs\OutgoingMessage ....................... RUNNING
+  2026-06-18 20:52:28 App\Jobs\B2CPayments ........................... RUNNING
+  2026-06-18 20:52:28 App\Jobs\OutgoingMessage .................. 72.99ms DONE
+  2026-06-18 20:52:33 App\Jobs\B2CPayments ........................... 5s FAIL
+  2026-06-18 20:52:33 App\Jobs\B2CPayments ........................... RUNNING
+  2026-06-18 20:52:39 App\Jobs\B2CPayments ........................... 6s FAIL
+  2026-06-18 20:52:39 App\Jobs\B2CPayments ........................... RUNNING
+  2026-06-18 20:52:47 App\Jobs\B2CPayments ........................... 7s FAIL
+  2026-06-18 20:53:26 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 20:53:26 App\Jobs\incoming ......................... 29.22ms DONE
+  2026-06-18 20:53:26 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 20:53:27 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 20:53:42 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 20:53:42 App\Jobs\SafResponse ...................... 42.19ms DONE
+  2026-06-18 20:53:42 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 20:53:42 App\Jobs\incoming ......................... 58.95ms DONE
+  2026-06-18 20:53:42 App\Jobs\OutgoingMessage ....................... RUNNING
+  2026-06-18 20:53:42 App\Jobs\OutgoingMessage ................. 107.54ms DONE
+  2026-06-18 20:54:31 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 20:54:31 App\Jobs\incoming ......................... 29.31ms DONE
+  2026-06-18 20:54:31 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 20:54:33 App\Jobs\STKRequest ............................ 2s DONE
+  2026-06-18 20:54:52 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 20:54:52 App\Jobs\SafResponse ...................... 38.43ms DONE
+  2026-06-18 20:56:04 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 20:56:04 App\Jobs\incoming ......................... 30.75ms DONE
+  2026-06-18 20:56:04 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 20:56:07 App\Jobs\STKRequest ............................ 2s DONE
+  2026-06-18 20:56:30 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 20:56:30 App\Jobs\SafResponse ...................... 57.07ms DONE
+  2026-06-18 20:56:30 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 20:56:30 App\Jobs\incoming ......................... 74.50ms DONE
+  2026-06-18 20:56:30 App\Jobs\OutgoingMessage ....................... RUNNING
+  2026-06-18 20:56:30 App\Jobs\OutgoingMessage .................. 50.29ms DONE
+  2026-06-18 20:57:46 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 20:57:46 App\Jobs\incoming ......................... 23.89ms DONE
+  2026-06-18 20:57:46 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 20:57:49 App\Jobs\STKRequest ............................ 2s DONE
+  2026-06-18 20:58:07 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 20:58:07 App\Jobs\SafResponse ...................... 22.31ms DONE
+  2026-06-18 20:58:40 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 20:58:40 App\Jobs\incoming ......................... 28.47ms DONE
+  2026-06-18 20:58:40 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 20:58:43 App\Jobs\STKRequest ............................ 2s DONE
+  2026-06-18 20:59:08 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 20:59:08 App\Jobs\SafResponse ...................... 40.68ms DONE
+  2026-06-18 20:59:50 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 20:59:50 App\Jobs\incoming ......................... 23.45ms DONE
+  2026-06-18 20:59:50 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 20:59:52 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 21:00:21 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 21:00:21 App\Jobs\SafResponse ...................... 52.39ms DONE
+  2026-06-18 21:06:05 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 21:06:05 App\Jobs\incoming ......................... 65.05ms DONE
+  2026-06-18 21:06:05 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 21:06:06 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 21:06:10 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 21:06:10 App\Jobs\SafResponse ...................... 17.79ms DONE
+  2026-06-18 22:21:03 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 22:21:03 App\Jobs\incoming ......................... 62.99ms DONE
+  2026-06-18 22:21:03 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 22:21:06 App\Jobs\STKRequest ............................ 3s DONE
+  2026-06-18 22:21:23 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 22:21:23 App\Jobs\SafResponse ...................... 17.66ms DONE
+  2026-06-18 22:24:52 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 22:24:52 App\Jobs\incoming ......................... 41.93ms DONE
+  2026-06-18 22:24:52 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 22:24:54 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 22:24:58 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 22:24:58 App\Jobs\incoming ......................... 25.31ms DONE
+  2026-06-18 22:24:58 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 22:25:00 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 22:25:06 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 22:25:06 App\Jobs\incoming ......................... 70.07ms DONE
+  2026-06-18 22:25:06 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 22:25:07 App\Jobs\STKRequest ...................... 955.62ms DONE
+  2026-06-18 22:25:09 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 22:25:09 App\Jobs\incoming ......................... 57.54ms DONE
+  2026-06-18 22:25:09 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 22:25:10 App\Jobs\STKRequest ...................... 834.05ms DONE
+  2026-06-18 22:25:18 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 22:25:18 App\Jobs\incoming ......................... 17.61ms DONE
+  2026-06-18 22:25:18 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 22:25:19 App\Jobs\STKRequest ...................... 978.79ms DONE
+  2026-06-18 22:25:19 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 22:25:19 App\Jobs\incoming ......................... 64.57ms DONE
+  2026-06-18 22:25:19 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 22:25:19 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 22:25:20 App\Jobs\SafResponse ...................... 29.75ms DONE
+  2026-06-18 22:25:22 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 22:25:22 App\Jobs\SafResponse ...................... 28.73ms DONE
+  2026-06-18 22:25:22 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 22:25:22 App\Jobs\SafResponse ...................... 25.55ms DONE
+  2026-06-18 22:25:22 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 22:25:22 App\Jobs\incoming ......................... 30.21ms DONE
+  2026-06-18 22:25:22 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 22:25:24 App\Jobs\STKRequest ............................ 4s DONE
+  2026-06-18 22:25:24 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 22:25:24 App\Jobs\SafResponse ...................... 22.07ms DONE
+  2026-06-18 22:25:25 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 22:25:25 App\Jobs\incoming ......................... 47.60ms DONE
+  2026-06-18 22:25:25 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 22:25:25 App\Jobs\STKRequest ............................ 3s DONE
+  2026-06-18 22:25:26 App\Jobs\STKRequest ...................... 879.66ms DONE
+  2026-06-18 22:25:29 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 22:25:29 App\Jobs\SafResponse ...................... 18.12ms DONE
+  2026-06-18 22:25:41 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 22:25:41 App\Jobs\SafResponse ...................... 18.62ms DONE
+  2026-06-18 22:25:42 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 22:25:42 App\Jobs\SafResponse ...................... 43.15ms DONE
+  2026-06-18 22:25:53 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 22:25:53 App\Jobs\SafResponse ...................... 25.61ms DONE
+  2026-06-18 22:26:08 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 22:26:08 App\Jobs\incoming ......................... 30.99ms DONE
+  2026-06-18 22:26:08 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 22:26:09 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 22:26:38 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 22:26:38 App\Jobs\SafResponse ...................... 41.28ms DONE
+  2026-06-18 23:11:18 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 23:11:18 App\Jobs\incoming ......................... 22.74ms DONE
+  2026-06-18 23:11:18 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 23:11:19 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 23:11:34 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 23:11:34 App\Jobs\SafResponse ...................... 20.27ms DONE
+  2026-06-18 23:38:20 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 23:38:20 App\Jobs\incoming ......................... 69.93ms DONE
+  2026-06-18 23:38:20 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 23:38:23 App\Jobs\STKRequest ............................ 2s DONE
+  2026-06-18 23:38:27 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 23:38:27 App\Jobs\SafResponse ...................... 19.00ms DONE
+  2026-06-18 23:49:33 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 23:49:33 App\Jobs\incoming ......................... 44.68ms DONE
+  2026-06-18 23:49:33 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 23:49:35 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 23:49:39 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 23:49:39 App\Jobs\SafResponse ...................... 45.46ms DONE
+  2026-06-18 23:50:28 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 23:50:28 App\Jobs\incoming ......................... 76.96ms DONE
+  2026-06-18 23:50:28 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 23:50:29 App\Jobs\STKRequest ...................... 950.79ms DONE
+  2026-06-18 23:50:32 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 23:50:32 App\Jobs\SafResponse ....................... 9.92ms DONE
+  2026-06-18 23:51:14 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 23:51:14 App\Jobs\incoming ......................... 30.18ms DONE
+  2026-06-18 23:51:15 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 23:51:16 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 23:51:44 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 23:51:44 App\Jobs\SafResponse ...................... 15.81ms DONE
+  2026-06-18 23:52:19 App\Jobs\incoming .............................. RUNNING
+  2026-06-18 23:52:19 App\Jobs\incoming ......................... 34.99ms DONE
+  2026-06-18 23:52:19 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-18 23:52:21 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-18 23:52:23 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-18 23:52:23 App\Jobs\SafResponse ...................... 17.19ms DONE
+  2026-06-19 00:56:35 App\Jobs\incoming .............................. RUNNING
+  2026-06-19 00:56:35 App\Jobs\incoming ......................... 43.82ms DONE
+  2026-06-19 00:56:35 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-19 00:56:38 App\Jobs\STKRequest ............................ 2s DONE
+  2026-06-19 00:56:53 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-19 00:56:53 App\Jobs\SafResponse ...................... 12.73ms DONE
+  2026-06-19 00:58:39 App\Jobs\incoming .............................. RUNNING
+  2026-06-19 00:58:39 App\Jobs\incoming ......................... 26.97ms DONE
+  2026-06-19 00:58:39 App\Jobs\incoming .............................. RUNNING
+  2026-06-19 00:58:39 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-19 00:58:39 App\Jobs\incoming ......................... 33.45ms DONE
+  2026-06-19 00:58:39 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-19 00:58:40 App\Jobs\STKRequest ...................... 942.00ms DONE
+  2026-06-19 00:58:40 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-19 00:58:43 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-19 00:58:44 App\Jobs\SafResponse ...................... 24.52ms DONE
+  2026-06-19 00:58:45 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-19 00:58:45 App\Jobs\SafResponse ...................... 12.63ms DONE
+  2026-06-19 00:59:00 App\Jobs\incoming .............................. RUNNING
+  2026-06-19 00:59:00 App\Jobs\incoming ......................... 73.05ms DONE
+  2026-06-19 00:59:00 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-19 00:59:01 App\Jobs\STKRequest ...................... 837.50ms DONE
+  2026-06-19 00:59:04 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-19 00:59:04 App\Jobs\SafResponse ...................... 19.40ms DONE
+  2026-06-19 00:59:22 App\Jobs\incoming .............................. RUNNING
+  2026-06-19 00:59:22 App\Jobs\incoming ......................... 29.80ms DONE
+  2026-06-19 00:59:22 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-19 00:59:23 App\Jobs\STKRequest ...................... 854.47ms DONE
+  2026-06-19 00:59:26 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-19 00:59:26 App\Jobs\SafResponse ...................... 25.62ms DONE
+  2026-06-19 00:59:46 App\Jobs\incoming .............................. RUNNING
+  2026-06-19 00:59:46 App\Jobs\incoming ......................... 27.37ms DONE
+  2026-06-19 00:59:46 App\Jobs\incoming .............................. RUNNING
+  2026-06-19 00:59:46 App\Jobs\incoming ......................... 19.26ms DONE
+  2026-06-19 00:59:46 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-19 00:59:47 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-19 00:59:48 App\Jobs\STKRequest ...................... 891.40ms DONE
+  2026-06-19 00:59:48 App\Jobs\incoming .............................. RUNNING
+  2026-06-19 00:59:48 App\Jobs\incoming ......................... 15.90ms DONE
+  2026-06-19 00:59:48 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-19 00:59:48 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-19 00:59:49 App\Jobs\STKRequest ...................... 855.52ms DONE
+  2026-06-19 00:59:51 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-19 00:59:51 App\Jobs\SafResponse ...................... 19.21ms DONE
+  2026-06-19 00:59:53 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-19 00:59:53 App\Jobs\SafResponse ...................... 16.94ms DONE
+  2026-06-19 01:00:23 App\Jobs\incoming .............................. RUNNING
+  2026-06-19 01:00:23 App\Jobs\incoming ........................ 174.44ms DONE
+  2026-06-19 01:00:23 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-19 01:00:24 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-19 01:00:27 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-19 01:00:27 App\Jobs\SafResponse ...................... 38.37ms DONE
+  2026-06-19 01:02:43 App\Jobs\incoming .............................. RUNNING
+  2026-06-19 01:02:43 App\Jobs\incoming ......................... 66.87ms DONE
+  2026-06-19 01:02:43 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-19 01:02:44 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-19 01:02:47 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-19 01:02:47 App\Jobs\SafResponse ....................... 9.37ms DONE
+  2026-06-19 01:03:26 App\Jobs\incoming .............................. RUNNING
+  2026-06-19 01:03:26 App\Jobs\incoming ........................ 148.10ms DONE
+  2026-06-19 01:03:26 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-19 01:03:27 App\Jobs\STKRequest ...................... 893.79ms DONE
+  2026-06-19 01:03:57 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-19 01:03:57 App\Jobs\SafResponse ...................... 15.78ms DONE
+  2026-06-19 01:05:57 App\Jobs\incoming .............................. RUNNING
+  2026-06-19 01:05:57 App\Jobs\incoming ......................... 33.26ms DONE
+  2026-06-19 01:05:57 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-19 01:05:58 App\Jobs\STKRequest ...................... 829.71ms DONE
+  2026-06-19 01:06:16 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-19 01:06:16 App\Jobs\SafResponse ...................... 14.76ms DONE
+  2026-06-19 01:08:13 App\Jobs\incoming .............................. RUNNING
+  2026-06-19 01:08:13 App\Jobs\incoming ......................... 51.15ms DONE
+  2026-06-19 01:08:13 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-19 01:08:15 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-19 01:09:02 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-19 01:09:02 App\Jobs\SafResponse ...................... 60.47ms DONE
+  2026-06-19 01:09:02 App\Jobs\incoming .............................. RUNNING
+  2026-06-19 01:09:02 App\Jobs\incoming ......................... 42.38ms DONE
+  2026-06-19 01:09:02 App\Jobs\OutgoingMessage ....................... RUNNING
+  2026-06-19 01:09:02 App\Jobs\OutgoingMessage ................. 270.30ms DONE
+  2026-06-19 01:09:21 App\Jobs\incoming .............................. RUNNING
+  2026-06-19 01:09:21 App\Jobs\incoming ......................... 21.22ms DONE
+  2026-06-19 01:09:21 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-19 01:09:22 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-19 01:09:26 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-19 01:09:26 App\Jobs\SafResponse ...................... 19.05ms DONE
+  2026-06-19 02:01:44 App\Jobs\incoming .............................. RUNNING
+  2026-06-19 02:01:44 App\Jobs\incoming ......................... 25.67ms DONE
+  2026-06-19 02:01:44 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-19 02:01:46 App\Jobs\STKRequest ............................ 2s DONE
+  2026-06-19 02:01:48 App\Jobs\incoming .............................. RUNNING
+  2026-06-19 02:01:49 App\Jobs\incoming ......................... 33.61ms DONE
+  2026-06-19 02:01:49 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-19 02:01:50 App\Jobs\STKRequest ...................... 963.24ms DONE
+  2026-06-19 02:01:50 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-19 02:01:50 App\Jobs\SafResponse ...................... 15.93ms DONE
+  2026-06-19 02:01:58 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-19 02:01:58 App\Jobs\SafResponse ...................... 16.27ms DONE
+  2026-06-19 02:02:04 App\Jobs\incoming .............................. RUNNING
+  2026-06-19 02:02:04 App\Jobs\incoming ......................... 25.25ms DONE
+  2026-06-19 02:02:04 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-19 02:02:05 App\Jobs\STKRequest ...................... 805.99ms DONE
+  2026-06-19 02:02:10 App\Jobs\incoming .............................. RUNNING
+  2026-06-19 02:02:10 App\Jobs\incoming ......................... 22.69ms DONE
+  2026-06-19 02:02:10 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-19 02:02:11 App\Jobs\STKRequest ...................... 862.79ms DONE
+  2026-06-19 02:02:31 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-19 02:02:31 App\Jobs\SafResponse ...................... 27.34ms DONE
+  2026-06-19 02:02:31 App\Jobs\incoming .............................. RUNNING
+  2026-06-19 02:02:31 App\Jobs\incoming ......................... 39.48ms DONE
+  2026-06-19 02:02:31 App\Jobs\OutgoingMessage ....................... RUNNING
+  2026-06-19 02:02:31 App\Jobs\OutgoingMessage ................. 260.33ms DONE
+  2026-06-19 02:02:40 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-19 02:02:41 App\Jobs\SafResponse ...................... 23.91ms DONE
+  2026-06-19 02:02:44 App\Jobs\incoming .............................. RUNNING
+  2026-06-19 02:02:44 App\Jobs\incoming ......................... 17.32ms DONE
+  2026-06-19 02:02:44 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-19 02:02:45 App\Jobs\STKRequest ...................... 973.26ms DONE
+  2026-06-19 02:03:14 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-19 02:03:14 App\Jobs\SafResponse ...................... 39.84ms DONE
+  2026-06-19 02:03:23 App\Jobs\incoming .............................. RUNNING
+  2026-06-19 02:03:23 App\Jobs\incoming ......................... 29.97ms DONE
+  2026-06-19 02:03:23 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-19 02:03:24 App\Jobs\STKRequest ...................... 900.11ms DONE
+  2026-06-19 02:03:27 App\Jobs\incoming .............................. RUNNING
+  2026-06-19 02:03:27 App\Jobs\incoming ......................... 23.75ms DONE
+  2026-06-19 02:03:27 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-19 02:03:28 App\Jobs\STKRequest ...................... 913.58ms DONE
+  2026-06-19 02:03:31 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-19 02:03:31 App\Jobs\SafResponse ...................... 10.30ms DONE
+  2026-06-19 02:03:41 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-19 02:03:41 App\Jobs\SafResponse ...................... 13.33ms DONE
+  2026-06-19 02:03:54 App\Jobs\incoming .............................. RUNNING
+  2026-06-19 02:03:54 App\Jobs\incoming ......................... 21.92ms DONE
+  2026-06-19 02:03:54 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-19 02:03:55 App\Jobs\STKRequest ...................... 867.95ms DONE
+  2026-06-19 02:03:59 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-19 02:03:59 App\Jobs\SafResponse ...................... 25.50ms DONE
+  2026-06-19 02:04:13 App\Jobs\incoming .............................. RUNNING
+  2026-06-19 02:04:13 App\Jobs\incoming ......................... 29.51ms DONE
+  2026-06-19 02:04:13 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-19 02:04:14 App\Jobs\STKRequest ...................... 861.73ms DONE
+  2026-06-19 02:04:37 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-19 02:04:37 App\Jobs\SafResponse ...................... 10.76ms DONE
+  2026-06-19 02:04:40 App\Jobs\incoming .............................. RUNNING
+  2026-06-19 02:04:40 App\Jobs\incoming ......................... 13.72ms DONE
+  2026-06-19 02:04:40 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-19 02:04:41 App\Jobs\incoming .............................. RUNNING
+  2026-06-19 02:04:41 App\Jobs\incoming ......................... 27.92ms DONE
+  2026-06-19 02:04:41 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-19 02:04:43 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-19 02:04:46 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-19 02:04:46 App\Jobs\SafResponse ...................... 13.77ms DONE
+  2026-06-19 02:04:46 App\Jobs\STKRequest ............................ 5s DONE
+  2026-06-19 02:05:04 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-19 02:05:04 App\Jobs\SafResponse ...................... 38.36ms DONE
+  2026-06-19 02:05:04 App\Jobs\incoming .............................. RUNNING
+  2026-06-19 02:05:04 App\Jobs\incoming ......................... 46.71ms DONE
+  2026-06-19 02:05:04 App\Jobs\OutgoingMessage ....................... RUNNING
+  2026-06-19 02:05:05 App\Jobs\OutgoingMessage ................. 290.58ms DONE
+  2026-06-19 02:05:30 App\Jobs\incoming .............................. RUNNING
+  2026-06-19 02:05:30 App\Jobs\incoming ......................... 18.62ms DONE
+  2026-06-19 02:05:30 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-19 02:05:31 App\Jobs\STKRequest ...................... 947.25ms DONE
+  2026-06-19 02:05:59 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-19 02:05:59 App\Jobs\SafResponse ...................... 47.64ms DONE
+  2026-06-19 02:16:15 App\Jobs\incoming .............................. RUNNING
+  2026-06-19 02:16:15 App\Jobs\incoming ......................... 28.43ms DONE
+  2026-06-19 02:16:15 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-19 02:16:16 App\Jobs\STKRequest ...................... 924.02ms DONE
+  2026-06-19 02:16:18 App\Jobs\incoming .............................. RUNNING
+  2026-06-19 02:16:18 App\Jobs\incoming ......................... 14.00ms DONE
+  2026-06-19 02:16:18 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-19 02:16:19 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-19 02:16:22 App\Jobs\incoming .............................. RUNNING
+  2026-06-19 02:16:22 App\Jobs\incoming ......................... 28.83ms DONE
+  2026-06-19 02:16:22 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-19 02:16:23 App\Jobs\STKRequest ...................... 805.60ms DONE
+  2026-06-19 02:16:23 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-19 02:16:23 App\Jobs\SafResponse ...................... 11.03ms DONE
+  2026-06-19 02:16:31 App\Jobs\incoming .............................. RUNNING
+  2026-06-19 02:16:31 App\Jobs\incoming ......................... 47.11ms DONE
+  2026-06-19 02:16:31 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-19 02:16:32 App\Jobs\STKRequest ...................... 968.30ms DONE
+  2026-06-19 02:16:35 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-19 02:16:35 App\Jobs\SafResponse ...................... 15.53ms DONE
+  2026-06-19 02:16:38 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-19 02:16:38 App\Jobs\SafResponse ...................... 25.53ms DONE
+  2026-06-19 02:16:41 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-19 02:16:41 App\Jobs\SafResponse ...................... 12.26ms DONE
+  2026-06-19 02:17:38 App\Jobs\incoming .............................. RUNNING
+  2026-06-19 02:17:38 App\Jobs\incoming ......................... 15.86ms DONE
+  2026-06-19 02:17:38 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-19 02:17:39 App\Jobs\STKRequest ...................... 821.10ms DONE
+  2026-06-19 02:17:48 App\Jobs\incoming .............................. RUNNING
+  2026-06-19 02:17:48 App\Jobs\incoming ......................... 26.27ms DONE
+  2026-06-19 02:17:48 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-19 02:17:49 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-19 02:17:52 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-19 02:17:53 App\Jobs\SafResponse ...................... 44.78ms DONE
+  2026-06-19 02:18:05 App\Jobs\incoming .............................. RUNNING
+  2026-06-19 02:18:05 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-19 02:18:05 App\Jobs\incoming ......................... 40.30ms DONE
+  2026-06-19 02:18:05 App\Jobs\STKRequest ...................... 833.07ms DONE
+  2026-06-19 02:18:07 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-19 02:18:07 App\Jobs\SafResponse ...................... 16.51ms DONE
+  2026-06-19 02:18:09 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-19 02:18:09 App\Jobs\SafResponse ...................... 12.39ms DONE
+  2026-06-19 02:18:47 App\Jobs\incoming .............................. RUNNING
+  2026-06-19 02:18:47 App\Jobs\incoming ......................... 43.73ms DONE
+  2026-06-19 02:18:47 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-19 02:18:48 App\Jobs\STKRequest ...................... 764.16ms DONE
+  2026-06-19 02:18:51 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-19 02:18:51 App\Jobs\SafResponse ...................... 23.43ms DONE
+  2026-06-19 02:22:34 App\Jobs\incoming .............................. RUNNING
+  2026-06-19 02:22:34 App\Jobs\incoming ......................... 29.30ms DONE
+  2026-06-19 02:22:34 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-19 02:22:35 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-19 02:22:37 App\Jobs\incoming .............................. RUNNING
+  2026-06-19 02:22:37 App\Jobs\incoming ......................... 24.27ms DONE
+  2026-06-19 02:22:37 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-19 02:22:38 App\Jobs\STKRequest ...................... 845.01ms DONE
+  2026-06-19 02:22:38 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-19 02:22:38 App\Jobs\SafResponse ...................... 11.07ms DONE
+  2026-06-19 02:22:58 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-19 02:22:58 App\Jobs\SafResponse ...................... 16.42ms DONE
+  2026-06-19 02:23:32 App\Jobs\incoming .............................. RUNNING
+  2026-06-19 02:23:32 App\Jobs\incoming ......................... 26.64ms DONE
+  2026-06-19 02:23:32 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-19 02:23:33 App\Jobs\STKRequest ...................... 907.20ms DONE
+  2026-06-19 02:23:36 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-19 02:23:36 App\Jobs\SafResponse ...................... 28.54ms DONE
+  2026-06-19 02:23:50 App\Jobs\incoming .............................. RUNNING
+  2026-06-19 02:23:50 App\Jobs\incoming ......................... 26.52ms DONE
+  2026-06-19 02:23:50 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-19 02:23:51 App\Jobs\STKRequest ...................... 990.45ms DONE
+  2026-06-19 02:23:54 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-19 02:23:54 App\Jobs\SafResponse ...................... 29.64ms DONE
+  2026-06-19 02:24:51 App\Jobs\incoming .............................. RUNNING
+  2026-06-19 02:24:51 App\Jobs\incoming ......................... 29.41ms DONE
+  2026-06-19 02:24:51 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-19 02:24:58 App\Jobs\STKRequest ............................ 6s DONE
+  2026-06-19 02:25:17 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-19 02:25:17 App\Jobs\SafResponse ...................... 20.71ms DONE
+  2026-06-19 02:25:52 App\Jobs\incoming .............................. RUNNING
+  2026-06-19 02:25:52 App\Jobs\incoming ......................... 41.97ms DONE
+  2026-06-19 02:25:52 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-19 02:25:53 App\Jobs\STKRequest ...................... 888.36ms DONE
+  2026-06-19 02:26:21 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-19 02:26:21 App\Jobs\SafResponse ...................... 58.71ms DONE
+  2026-06-19 02:27:41 App\Jobs\incoming .............................. RUNNING
+  2026-06-19 02:27:41 App\Jobs\incoming ......................... 22.67ms DONE
+  2026-06-19 02:27:41 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-19 02:27:42 App\Jobs\STKRequest ...................... 783.19ms DONE
+  2026-06-19 02:28:09 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-19 02:28:09 App\Jobs\SafResponse ...................... 40.25ms DONE
+  2026-06-19 02:28:09 App\Jobs\incoming .............................. RUNNING
+  2026-06-19 02:28:09 App\Jobs\incoming ......................... 88.06ms DONE
+  2026-06-19 02:28:09 App\Jobs\OutgoingMessage ....................... RUNNING
+  2026-06-19 02:28:10 App\Jobs\OutgoingMessage ................. 261.60ms DONE
+  2026-06-19 03:12:33 App\Jobs\incoming .............................. RUNNING
+  2026-06-19 03:12:33 App\Jobs\incoming ......................... 21.93ms DONE
+  2026-06-19 03:12:33 App\Jobs\incoming .............................. RUNNING
+  2026-06-19 03:12:33 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-19 03:12:33 App\Jobs\incoming ......................... 37.67ms DONE
+  2026-06-19 03:12:33 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-19 03:12:35 App\Jobs\STKRequest ............................ 2s DONE
+  2026-06-19 03:12:40 App\Jobs\STKRequest ............................ 7s DONE
+  2026-06-19 03:12:43 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-19 03:12:43 App\Jobs\SafResponse ....................... 7.08ms DONE
+  2026-06-19 03:13:03 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-19 03:13:03 App\Jobs\SafResponse ...................... 14.04ms DONE
+  2026-06-19 03:13:49 App\Jobs\incoming .............................. RUNNING
+  2026-06-19 03:13:49 App\Jobs\incoming ......................... 22.56ms DONE
+  2026-06-19 03:13:49 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-19 03:13:50 App\Jobs\STKRequest ...................... 845.04ms DONE
+  2026-06-19 03:13:53 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-19 03:13:53 App\Jobs\SafResponse ...................... 19.01ms DONE
+  2026-06-19 05:12:50 App\Jobs\incoming .............................. RUNNING
+  2026-06-19 05:12:50 App\Jobs\incoming ......................... 20.52ms DONE
+  2026-06-19 05:12:50 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-19 05:12:52 App\Jobs\STKRequest ............................ 2s DONE
+  2026-06-19 05:13:20 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-19 05:13:20 App\Jobs\SafResponse ...................... 31.99ms DONE
+  2026-06-19 05:14:32 App\Jobs\incoming .............................. RUNNING
+  2026-06-19 05:14:32 App\Jobs\incoming ......................... 20.85ms DONE
+  2026-06-19 05:14:32 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-19 05:14:33 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-19 05:15:03 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-19 05:15:03 App\Jobs\SafResponse ...................... 19.79ms DONE
+  2026-06-19 05:33:29 App\Jobs\incoming .............................. RUNNING
+  2026-06-19 05:33:29 App\Jobs\incoming ......................... 79.96ms DONE
+  2026-06-19 05:33:29 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-19 05:33:30 App\Jobs\STKRequest ...................... 812.79ms DONE
+  2026-06-19 05:33:58 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-19 05:33:58 App\Jobs\SafResponse ...................... 13.34ms DONE
+  2026-06-19 05:35:10 App\Jobs\incoming .............................. RUNNING
+  2026-06-19 05:35:10 App\Jobs\incoming ......................... 27.75ms DONE
+  2026-06-19 05:35:10 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-19 05:35:16 App\Jobs\STKRequest ............................ 5s DONE
+  2026-06-19 05:35:40 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-19 05:35:40 App\Jobs\SafResponse ...................... 32.68ms DONE
+  2026-06-19 05:35:40 App\Jobs\incoming .............................. RUNNING
+  2026-06-19 05:35:40 App\Jobs\incoming ......................... 66.54ms DONE
+  2026-06-19 05:35:40 App\Jobs\OutgoingMessage ....................... RUNNING
+  2026-06-19 05:35:40 App\Jobs\OutgoingMessage ................. 265.31ms DONE
+  2026-06-19 05:37:08 App\Jobs\incoming .............................. RUNNING
+  2026-06-19 05:37:08 App\Jobs\incoming ......................... 22.63ms DONE
+  2026-06-19 05:37:08 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-19 05:37:08 App\Jobs\STKRequest ...................... 936.30ms DONE
+  2026-06-19 05:37:38 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-19 05:37:38 App\Jobs\SafResponse ...................... 34.45ms DONE
+  2026-06-19 05:39:05 App\Jobs\incoming .............................. RUNNING
+  2026-06-19 05:39:05 App\Jobs\incoming ......................... 45.07ms DONE
+  2026-06-19 05:39:05 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-19 05:39:12 App\Jobs\STKRequest ............................ 6s DONE
+  2026-06-19 05:39:42 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-19 05:39:42 App\Jobs\SafResponse ...................... 11.89ms DONE
+  2026-06-19 05:41:06 App\Jobs\incoming .............................. RUNNING
+  2026-06-19 05:41:06 App\Jobs\incoming ......................... 57.40ms DONE
+  2026-06-19 05:41:06 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-19 05:41:07 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-19 05:41:07 App\Jobs\incoming .............................. RUNNING
+  2026-06-19 05:41:07 App\Jobs\incoming ......................... 18.42ms DONE
+  2026-06-19 05:41:07 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-19 05:41:08 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-19 05:41:23 App\Jobs\incoming .............................. RUNNING
+  2026-06-19 05:41:24 App\Jobs\incoming ......................... 26.49ms DONE
+  2026-06-19 05:41:24 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-19 05:41:24 App\Jobs\STKRequest ...................... 791.24ms DONE
+  2026-06-19 05:41:30 App\Jobs\incoming .............................. RUNNING
+  2026-06-19 05:41:30 App\Jobs\incoming ......................... 22.93ms DONE
+  2026-06-19 05:41:30 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-19 05:41:30 App\Jobs\SafResponse ...................... 21.26ms DONE
+  2026-06-19 05:41:30 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-19 05:41:31 App\Jobs\incoming .............................. RUNNING
+  2026-06-19 05:41:31 App\Jobs\incoming ......................... 55.45ms DONE
+  2026-06-19 05:41:31 App\Jobs\OutgoingMessage ....................... RUNNING
+  2026-06-19 05:41:31 App\Jobs\OutgoingMessage ................. 269.63ms DONE
+  2026-06-19 05:41:31 App\Jobs\B2CPayments ........................... RUNNING
+  2026-06-19 05:41:36 App\Jobs\B2CPayments ........................... 4s FAIL
+  2026-06-19 05:41:36 App\Jobs\B2CPayments ........................... RUNNING
+  2026-06-19 05:41:36 App\Jobs\STKRequest ............................ 5s DONE
+  2026-06-19 05:41:41 App\Jobs\B2CPayments ........................... 4s FAIL
+  2026-06-19 05:41:41 App\Jobs\B2CPayments ........................... RUNNING
+  2026-06-19 05:41:42 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-19 05:41:42 App\Jobs\SafResponse ...................... 25.04ms DONE
+  2026-06-19 05:41:42 App\Jobs\incoming .............................. RUNNING
+  2026-06-19 05:41:42 App\Jobs\incoming ......................... 35.71ms DONE
+  2026-06-19 05:41:42 App\Jobs\OutgoingMessage ....................... RUNNING
+  2026-06-19 05:41:43 App\Jobs\OutgoingMessage ................. 248.16ms DONE
+  2026-06-19 05:41:45 App\Jobs\B2CPayments ........................... 4s FAIL
+  2026-06-19 05:41:54 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-19 05:41:55 App\Jobs\SafResponse ...................... 35.60ms DONE
+  2026-06-19 05:42:04 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-19 05:42:04 App\Jobs\SafResponse ...................... 41.77ms DONE
+  2026-06-19 05:42:34 App\Jobs\incoming .............................. RUNNING
+  2026-06-19 05:42:34 App\Jobs\incoming ......................... 28.62ms DONE
+  2026-06-19 05:42:34 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-19 05:42:35 App\Jobs\STKRequest ...................... 885.97ms DONE
+  2026-06-19 05:42:50 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-19 05:42:50 App\Jobs\SafResponse ...................... 48.69ms DONE
+  2026-06-19 05:42:50 App\Jobs\incoming .............................. RUNNING
+  2026-06-19 05:42:50 App\Jobs\incoming ......................... 58.07ms DONE
+  2026-06-19 05:42:50 App\Jobs\OutgoingMessage ....................... RUNNING
+  2026-06-19 05:42:50 App\Jobs\OutgoingMessage ................. 269.29ms DONE
+  2026-06-19 05:44:04 App\Jobs\incoming .............................. RUNNING
+  2026-06-19 05:44:04 App\Jobs\incoming ......................... 19.64ms DONE
+  2026-06-19 05:44:04 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-19 05:44:05 App\Jobs\STKRequest ...................... 834.37ms DONE
+  2026-06-19 05:44:20 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-19 05:44:20 App\Jobs\SafResponse ...................... 18.62ms DONE
+  2026-06-19 05:46:20 App\Jobs\incoming .............................. RUNNING
+  2026-06-19 05:46:20 App\Jobs\incoming ......................... 21.81ms DONE
+  2026-06-19 05:46:20 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-19 05:46:21 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-19 05:46:41 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-19 05:46:41 App\Jobs\SafResponse ...................... 45.20ms DONE
+  2026-06-19 05:46:42 App\Jobs\incoming .............................. RUNNING
+  2026-06-19 05:46:42 App\Jobs\incoming ......................... 56.38ms DONE
+  2026-06-19 05:46:42 App\Jobs\OutgoingMessage ....................... RUNNING
+  2026-06-19 05:46:42 App\Jobs\OutgoingMessage ................. 292.39ms DONE
+  2026-06-19 05:48:30 App\Jobs\incoming .............................. RUNNING
+  2026-06-19 05:48:30 App\Jobs\incoming ......................... 34.80ms DONE
+  2026-06-19 05:48:30 App\Jobs\incoming .............................. RUNNING
+  2026-06-19 05:48:30 App\Jobs\incoming ......................... 17.36ms DONE
+  2026-06-19 05:48:30 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-19 05:48:30 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-19 05:48:31 App\Jobs\STKRequest ...................... 933.53ms DONE
+  2026-06-19 05:48:31 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-19 05:48:46 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-19 05:48:46 App\Jobs\SafResponse ...................... 10.61ms DONE
+  2026-06-19 05:48:58 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-19 05:48:58 App\Jobs\SafResponse ...................... 23.82ms DONE
+  2026-06-19 05:48:58 App\Jobs\incoming .............................. RUNNING
+  2026-06-19 05:48:58 App\Jobs\incoming ......................... 54.27ms DONE
+  2026-06-19 05:48:58 App\Jobs\OutgoingMessage ....................... RUNNING
+  2026-06-19 05:48:58 App\Jobs\OutgoingMessage ................. 265.39ms DONE
+  2026-06-19 05:50:28 App\Jobs\incoming .............................. RUNNING
+  2026-06-19 05:50:28 App\Jobs\incoming ......................... 16.74ms DONE
+  2026-06-19 05:50:28 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-19 05:50:29 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-19 05:50:52 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-19 05:50:52 App\Jobs\SafResponse ...................... 31.65ms DONE
+  2026-06-19 05:50:52 App\Jobs\incoming .............................. RUNNING
+  2026-06-19 05:50:52 App\Jobs\incoming ......................... 46.20ms DONE
+  2026-06-19 05:50:52 App\Jobs\OutgoingMessage ....................... RUNNING
+  2026-06-19 05:50:53 App\Jobs\OutgoingMessage ................. 258.70ms DONE
+  2026-06-19 05:53:45 App\Jobs\incoming .............................. RUNNING
+  2026-06-19 05:53:45 App\Jobs\incoming ......................... 29.61ms DONE
+  2026-06-19 05:53:45 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-19 05:53:45 App\Jobs\STKRequest ...................... 901.83ms DONE
+  2026-06-19 05:54:10 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-19 05:54:10 App\Jobs\SafResponse ...................... 20.03ms DONE
+  2026-06-19 05:54:10 App\Jobs\incoming .............................. RUNNING
+  2026-06-19 05:54:10 App\Jobs\incoming ......................... 62.15ms DONE
+  2026-06-19 05:54:10 App\Jobs\OutgoingMessage ....................... RUNNING
+  2026-06-19 05:54:10 App\Jobs\OutgoingMessage ................. 268.20ms DONE
+  2026-06-19 05:54:14 App\Jobs\incoming .............................. RUNNING
+  2026-06-19 05:54:15 App\Jobs\incoming ......................... 28.51ms DONE
+  2026-06-19 05:54:15 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-19 05:54:16 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-19 05:54:28 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-19 05:54:28 App\Jobs\SafResponse ...................... 20.51ms DONE
+  2026-06-19 05:56:51 App\Jobs\incoming .............................. RUNNING
+  2026-06-19 05:56:51 App\Jobs\incoming ......................... 17.10ms DONE
+  2026-06-19 05:56:51 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-19 05:56:57 App\Jobs\STKRequest ............................ 6s DONE
+  2026-06-19 05:57:12 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-19 05:57:12 App\Jobs\SafResponse ...................... 25.25ms DONE
+  2026-06-19 06:03:50 App\Jobs\incoming .............................. RUNNING
+  2026-06-19 06:03:50 App\Jobs\incoming ......................... 15.26ms DONE
+  2026-06-19 06:03:50 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-19 06:03:51 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-19 06:04:03 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-19 06:04:03 App\Jobs\SafResponse ...................... 17.61ms DONE
+  2026-06-19 06:41:00 App\Jobs\incoming .............................. RUNNING
+  2026-06-19 06:41:00 App\Jobs\incoming ......................... 42.69ms DONE
+  2026-06-19 06:41:00 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-19 06:41:04 App\Jobs\STKRequest ............................ 3s DONE
+  2026-06-19 06:41:32 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-19 06:41:32 App\Jobs\SafResponse ...................... 10.34ms DONE
+  2026-06-19 06:55:25 App\Jobs\incoming .............................. RUNNING
+  2026-06-19 06:55:25 App\Jobs\incoming ......................... 45.34ms DONE
+  2026-06-19 06:55:25 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-19 06:55:26 App\Jobs\STKRequest ...................... 854.09ms DONE
+  2026-06-19 06:55:38 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-19 06:55:38 App\Jobs\SafResponse ...................... 97.37ms DONE
+  2026-06-19 06:55:47 App\Jobs\incoming .............................. RUNNING
+  2026-06-19 06:55:47 App\Jobs\incoming ......................... 32.54ms DONE
+  2026-06-19 06:55:47 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-19 06:55:48 App\Jobs\STKRequest ...................... 819.93ms DONE
+  2026-06-19 06:55:57 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-19 06:55:57 App\Jobs\SafResponse ...................... 12.66ms DONE
+  2026-06-19 06:57:15 App\Jobs\incoming .............................. RUNNING
+  2026-06-19 06:57:15 App\Jobs\incoming ......................... 45.52ms DONE
+  2026-06-19 06:57:15 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-19 06:57:21 App\Jobs\STKRequest ............................ 5s DONE
+  2026-06-19 06:57:36 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-19 06:57:36 App\Jobs\SafResponse ...................... 10.15ms DONE
+  2026-06-19 06:59:09 App\Jobs\incoming .............................. RUNNING
+  2026-06-19 06:59:09 App\Jobs\incoming ......................... 23.77ms DONE
+  2026-06-19 06:59:09 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-19 06:59:11 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-19 06:59:52 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-19 06:59:52 App\Jobs\SafResponse ...................... 30.62ms DONE
+  2026-06-19 07:01:10 App\Jobs\incoming .............................. RUNNING
+  2026-06-19 07:01:10 App\Jobs\incoming ......................... 31.24ms DONE
+  2026-06-19 07:01:10 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-19 07:01:12 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-19 07:01:47 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-19 07:01:47 App\Jobs\SafResponse ...................... 73.20ms DONE
+  2026-06-19 07:01:47 App\Jobs\incoming .............................. RUNNING
+  2026-06-19 07:01:47 App\Jobs\incoming ......................... 63.90ms DONE
+  2026-06-19 07:01:47 App\Jobs\OutgoingMessage ....................... RUNNING
+  2026-06-19 07:01:47 App\Jobs\OutgoingMessage .................. 55.35ms DONE
+  2026-06-19 07:01:47 App\Jobs\B2CPayments ........................... RUNNING
+  2026-06-19 07:01:52 App\Jobs\B2CPayments ........................... 4s FAIL
+  2026-06-19 07:01:52 App\Jobs\B2CPayments ........................... RUNNING
+  2026-06-19 07:01:57 App\Jobs\B2CPayments ........................... 4s FAIL
+  2026-06-19 07:01:57 App\Jobs\B2CPayments ........................... RUNNING
+  2026-06-19 07:02:02 App\Jobs\B2CPayments ........................... 4s FAIL
+  2026-06-19 07:08:30 App\Jobs\incoming .............................. RUNNING
+  2026-06-19 07:08:30 App\Jobs\incoming ......................... 18.77ms DONE
+  2026-06-19 07:08:30 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-19 07:08:31 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-19 07:08:45 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-19 07:08:45 App\Jobs\SafResponse ...................... 24.80ms DONE
+  2026-06-19 07:23:52 App\Jobs\incoming .............................. RUNNING
+  2026-06-19 07:23:52 App\Jobs\incoming ......................... 26.57ms DONE
+  2026-06-19 07:23:52 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-19 07:23:53 App\Jobs\STKRequest ...................... 974.06ms DONE
+  2026-06-19 07:24:10 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-19 07:24:10 App\Jobs\SafResponse ...................... 12.39ms DONE
+  2026-06-19 07:26:03 App\Jobs\incoming .............................. RUNNING
+  2026-06-19 07:26:03 App\Jobs\incoming ......................... 55.20ms DONE
+  2026-06-19 07:26:03 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-19 07:26:09 App\Jobs\STKRequest ............................ 6s DONE
+  2026-06-19 07:26:36 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-19 07:26:36 App\Jobs\SafResponse ...................... 80.38ms DONE
+  2026-06-19 07:26:49 App\Jobs\incoming .............................. RUNNING
+  2026-06-19 07:26:49 App\Jobs\incoming ......................... 36.01ms DONE
+  2026-06-19 07:26:49 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-19 07:26:50 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-19 07:26:57 App\Jobs\incoming .............................. RUNNING
+  2026-06-19 07:26:57 App\Jobs\incoming ......................... 38.96ms DONE
+  2026-06-19 07:26:57 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-19 07:26:58 App\Jobs\STKRequest ............................ 1s DONE
+  2026-06-19 07:27:05 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-19 07:27:05 App\Jobs\SafResponse ...................... 32.15ms DONE
+  2026-06-19 07:27:13 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-19 07:27:13 App\Jobs\SafResponse ...................... 17.38ms DONE
+  2026-06-19 07:27:19 App\Jobs\incoming .............................. RUNNING
+  2026-06-19 07:27:19 App\Jobs\incoming ......................... 33.28ms DONE
+  2026-06-19 07:27:19 App\Jobs\incoming .............................. RUNNING
+  2026-06-19 07:27:19 App\Jobs\incoming ......................... 21.74ms DONE
+  2026-06-19 07:27:19 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-19 07:27:20 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-19 07:27:20 App\Jobs\STKRequest ...................... 953.89ms DONE
+  2026-06-19 07:27:29 App\Jobs\incoming .............................. RUNNING
+  2026-06-19 07:27:29 App\Jobs\incoming ......................... 38.04ms DONE
+  2026-06-19 07:27:29 App\Jobs\STKRequest ............................ RUNNING
+  2026-06-19 07:27:30 App\Jobs\STKRequest ...................... 824.06ms DONE
+  2026-06-19 07:27:32 App\Jobs\STKRequest ........................... 11s DONE
+  2026-06-19 07:27:33 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-19 07:27:33 App\Jobs\SafResponse ...................... 37.56ms DONE
+  2026-06-19 07:27:47 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-19 07:27:47 App\Jobs\SafResponse ...................... 34.42ms DONE
+  2026-06-19 07:27:47 App\Jobs\incoming .............................. RUNNING
+  2026-06-19 07:27:47 App\Jobs\incoming ......................... 50.23ms DONE
+  2026-06-19 07:27:47 App\Jobs\OutgoingMessage ....................... RUNNING
+  2026-06-19 07:27:47 App\Jobs\OutgoingMessage ................. 289.74ms DONE
+  2026-06-19 07:27:59 App\Jobs\SafResponse ........................... RUNNING
+  2026-06-19 07:27:59 App\Jobs\SafResponse ...................... 14.22ms DONE
