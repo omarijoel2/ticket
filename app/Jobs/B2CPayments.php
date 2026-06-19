@@ -35,22 +35,48 @@ class B2CPayments implements ShouldQueue
      */
     public function handle(): void
     {
-        $b2c_consumerKey        =   env('SAFARICOM_B2C_CONSUMER_KEY', ''); 
-        $b2c_consumerSecret     =   env('SAFARICOM_B2C_CONSUMER_SECRET', '');
-        $b2c_username           =   env('SAFARICOM_B2C_USERNAME', '');
-        $b2c_paybill            = env('SAFARICOM_B2C_PAYBILL', '');
-        $securityCredential =   env('SAFARICOM_B2C_SECURITY_CREDENTIAL', '');        
-        $b2c_bearer         =   Cache::get('b2c_access_token');
-        $amount         =   $this->amount;
-        $response   =    $this->b2cPayment($b2c_bearer,$securityCredential,$amount,$b2c_paybill, $this->phoneNumber,$b2c_username);
-        
-        if (isset($response['errorCode']) && $response['errorCode'] == '401.002.01')
-        {
-            Log::error('Invalid B2C Access Token.'); 
-            $this->getAccessToken($b2c_consumerKey,$b2c_consumerSecret);
-            $b2c_bearer         =   Cache::get('b2c_access_token');
-            $response   =    $this->b2cPayment($b2c_bearer,$securityCredential,$amount,$b2c_paybill, $this->phoneNumber,$b2c_username);
+        $b2c_consumerKey    = env('SAFARICOM_B2C_CONSUMER_KEY', '');
+        $b2c_consumerSecret = env('SAFARICOM_B2C_CONSUMER_SECRET', '');
+        $b2c_username       = env('SAFARICOM_B2C_USERNAME', '');
+        $b2c_paybill        = env('SAFARICOM_B2C_PAYBILL', '');
+
+        // Auto-encrypt if a plain initiator password is provided; otherwise use pre-encrypted value
+        $initiatorPassword  = env('SAFARICOM_B2C_INITIATOR_PASSWORD', '');
+        $securityCredential = $initiatorPassword
+            ? $this->securityCredential($initiatorPassword)
+            : env('SAFARICOM_B2C_SECURITY_CREDENTIAL', '');
+
+        // Ensure we have a valid access token
+        $b2c_bearer = Cache::get('b2c_access_token');
+        if (empty($b2c_bearer)) {
+            Log::info('B2C: No cached token, fetching new one.');
+            try {
+                $this->getAccessToken($b2c_consumerKey, $b2c_consumerSecret);
+            } catch (\Throwable $th) {
+                Log::error('B2C: Failed to fetch access token', ['error' => $th->getMessage()]);
+                return;
+            }
+            $b2c_bearer = Cache::get('b2c_access_token');
         }
+
+        $amount   = $this->amount;
+        $response = $this->b2cPayment($b2c_bearer, $securityCredential, $amount, $b2c_paybill, $this->phoneNumber, $b2c_username);
+
+        // Token expired — refresh and retry once
+        $errorCode = $response['errorCode'] ?? $response['ResultCode'] ?? null;
+        if ($errorCode == '401.002.01' || $errorCode == '401.002.02') {
+            Log::warning('B2C: Access token expired, refreshing.');
+            try {
+                $this->getAccessToken($b2c_consumerKey, $b2c_consumerSecret);
+            } catch (\Throwable $th) {
+                Log::error('B2C: Failed to refresh access token', ['error' => $th->getMessage()]);
+                return;
+            }
+            $b2c_bearer = Cache::get('b2c_access_token');
+            $response   = $this->b2cPayment($b2c_bearer, $securityCredential, $amount, $b2c_paybill, $this->phoneNumber, $b2c_username);
+        }
+
+        Log::info('B2C: Final response', ['response' => $response]);
     }
 
     public function b2cPayment($bearer,$securityCredential,$amount,$paybill, $recepient,$initiator)
