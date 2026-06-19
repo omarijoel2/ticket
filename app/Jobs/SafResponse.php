@@ -40,6 +40,12 @@ class SafResponse implements ShouldQueue
     public function handle(): void
     {
         if ($this->response ==  'b2c') {
+            Log::info('B2C callback received', [
+                'ResultCode' => $this->request['Result']['ResultCode'] ?? null,
+                'ResultDesc' => $this->request['Result']['ResultDesc'] ?? null,
+                'TransactionID' => $this->request['Result']['TransactionID'] ?? null,
+                'ConversationID' => $this->request['Result']['ConversationID'] ?? null,
+            ]);
             $b2c_payments   =   b2c_payments::where('conversation_id',$this->request['Result']['ConversationID'])
                                         ->where('originator_conversation_id',$this->request['Result']['OriginatorConversationID'])
                                         ->first();

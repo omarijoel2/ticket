@@ -3755,3 +3755,7 @@ CONTEXT:  unnamed portal parameter $1 = '...' at /var/www/ticket15/vendor/larave
 [2026-06-19 12:21:58] local.INFO: B2C: No cached token, fetching new one.  
 [2026-06-19 12:22:00] local.ERROR: STK push request failed {"status_code":400,"response":{"requestId":"f6db-42ee-990c-e3d71e121fdc833","errorCode":"400.002.02","errorMessage":"Bad Request - Invalid SecurityCredential"}} 
 [2026-06-19 12:22:00] local.INFO: B2C: Final response {"response":{"requestId":"f6db-42ee-990c-e3d71e121fdc833","errorCode":"400.002.02","errorMessage":"Bad Request - Invalid SecurityCredential"}} 
+[2026-06-19 14:34:35] local.INFO: B2C: No cached token, fetching new one.  
+[2026-06-19 14:34:38] local.INFO: B2C push request successful {"response":{"ConversationID":"AG_20260619_0100175311o9u1p9uq6r","OriginatorConversationID":"a50d-493f-981d-01a4d1a7d2c73478","ResponseCode":"0","ResponseDescription":"Accept the service request successfully."}} 
+[2026-06-19 14:34:38] local.WARNING: B2C: No matching player found for payout; persisting payout without player_id. {"msisdn":"700000000"} 
+[2026-06-19 14:34:38] local.INFO: B2C: Final response {"response":{"ConversationID":"AG_20260619_0100175311o9u1p9uq6r","OriginatorConversationID":"a50d-493f-981d-01a4d1a7d2c73478","ResponseCode":"0","ResponseDescription":"Accept the service request successfully."}} 
