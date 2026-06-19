@@ -40,11 +40,8 @@ class B2CPayments implements ShouldQueue
         $b2c_username       = env('SAFARICOM_B2C_USERNAME', '');
         $b2c_paybill        = env('SAFARICOM_B2C_PAYBILL', '');
 
-        // Auto-encrypt if a plain initiator password is provided; otherwise use pre-encrypted value
-        $initiatorPassword  = env('SAFARICOM_B2C_INITIATOR_PASSWORD', '');
-        $securityCredential = $initiatorPassword
-            ? $this->securityCredential($initiatorPassword)
-            : env('SAFARICOM_B2C_SECURITY_CREDENTIAL', '');
+        // Use the pre-encrypted security credential directly (encrypted with Safaricom production cert)
+        $securityCredential = env('SAFARICOM_B2C_SECURITY_CREDENTIAL', '');
 
         // Ensure we have a valid access token
         $b2c_bearer = Cache::get('b2c_access_token');
