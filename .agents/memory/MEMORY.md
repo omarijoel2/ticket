@@ -1,0 +1,1 @@
+- [M-Pesa B2C error codes](mpesa-b2c-error-codes.md) — Safaricom B2C payout errors: 400.002.02 = credential decryption fails (code/cert); ResultCode 21 = portal permission issue (not code).

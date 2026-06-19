@@ -56,6 +56,11 @@ class B2CPayments implements ShouldQueue
             $b2c_bearer = Cache::get('b2c_access_token');
         }
 
+        if (empty($b2c_bearer)) {
+            Log::error('B2C: No access token available, aborting payment request.');
+            return;
+        }
+
         $amount   = $this->amount;
         $response = $this->b2cPayment($b2c_bearer, $securityCredential, $amount, $b2c_paybill, $this->phoneNumber, $b2c_username);
 
@@ -99,7 +104,6 @@ class B2CPayments implements ShouldQueue
             'Content-Type' => 'application/json',
             'Authorization' => $bearer,
         ])
-            ->withoutVerifying()
             ->post($url, $json_data);
 
         $response_array = $response->json();
@@ -111,10 +115,13 @@ class B2CPayments implements ShouldQueue
 
             $player =   player::where('number',$msisdn)->first();
 
+            if (!$player) {
+                Log::warning('B2C: No matching player found for payout; persisting payout without player_id.', ['msisdn' => $msisdn]);
+            }
+
             $b2c_payments                               =   new b2c_payments;
-            $b2c_payments->player_id                    =   $player->id;
+            $b2c_payments->player_id                    =   $player->id ?? null;
             $b2c_payments->msisdn                       =   $msisdn;
-            $b2c_payments->player_id                    =   $player->id;
             $b2c_payments->conversation_id              =   $response_array['ConversationID'];
             $b2c_payments->amount                       =   $amount;
             $b2c_payments->originator_conversation_id   =   $response_array['OriginatorConversationID'];
@@ -124,20 +131,20 @@ class B2CPayments implements ShouldQueue
             
             return $response_array;
         } else {
-            Log::error('STK push request failed', [
+            Log::error('B2C payment request failed', [
                 'status_code' => $response->status(),
                 'response' => $response_array
             ]);
             return $response_array;
         }
     } catch (\Throwable $th) {
-        Log::error('Exception occurred during STK push', [
+        Log::error('Exception occurred during B2C payment', [
             'exception' => $th->getMessage(),
             'stack_trace' => $th->getTraceAsString()
         ]);
         return [
             'error' => true,
-            'message' => 'Exception occurred during STK push',
+            'message' => 'Exception occurred during B2C payment',
             'details' => $th->getMessage(),
         ];
     }
@@ -151,8 +158,7 @@ class B2CPayments implements ShouldQueue
     public function getAccessToken($consumerKey, $consumerSecret)
     {
         $url = 'https://api.safaricom.co.ke/oauth/v1/generate?grant_type=client_credentials';
-        $response = Http::withoutVerifying()
-            ->retry(3, 1000)
+        $response = Http::retry(3, 1000)
             ->withBasicAuth($consumerKey, $consumerSecret)
             ->get($url);
 
