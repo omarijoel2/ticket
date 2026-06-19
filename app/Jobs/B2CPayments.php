@@ -64,8 +64,8 @@ class B2CPayments implements ShouldQueue
             "PartyA"                =>  $paybill,
             "PartyB"                =>  $recepient,
             "Remarks"               =>  "Testing",
-            "QueueTimeOutURL"       =>  env('APP_URL', '') . "api/b2cResponse",
-            "ResultURL"             =>  env('APP_URL', '') . "api/b2cResponse",
+            "QueueTimeOutURL"       =>  env('APP_URL', '') . "/api/b2cResponse",
+            "ResultURL"             =>  env('APP_URL', '') . "/api/b2cResponse",
             "Occasion"              =>  "Testing"
         );
 
