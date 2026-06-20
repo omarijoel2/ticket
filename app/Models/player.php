@@ -11,5 +11,15 @@ class player extends Model
 
     protected $fillable = [
         'number',
+        'balance',
+        'first_played_at',
+        'reminders_enabled',
+        'reminder_last_sent_at',
+    ];
+
+    protected $casts = [
+        'first_played_at' => 'datetime',
+        'reminder_last_sent_at' => 'datetime',
+        'reminders_enabled' => 'boolean',
     ];
 }

@@ -27,7 +27,7 @@ outputType = "webview"
 
 [[workflows.workflow.tasks]]
 task = "shell.exec"
-args = "php artisan queue:work --tries=3 --timeout=60 & php artisan serve --host=0.0.0.0 --port=5000"
+args = "php artisan queue:work --tries=3 --timeout=60 & php artisan schedule:work & php artisan serve --host=0.0.0.0 --port=5000"
 waitForPort = 5000
 
 [[ports]]
@@ -43,3 +43,4 @@ build = ["bash", "-c", "composer install --no-dev --optimize-autoloader && npm i
 
 [userenv.development]
 APP_URL = "https://725730bb-1090-4e6b-9b5b-c0074f174ea9-00-1s6cf3cg30uxo.kirk.replit.dev"
+APP_TIMEZONE = "Africa/Nairobi"

@@ -61,6 +61,9 @@ class incoming implements ShouldQueue
         if ($selection !== null) {
             if  ($player->balance >= $selection->min_bet){
                 $player->balance   =   0;
+                if (is_null($player->first_played_at)) {
+                    $player->first_played_at = now();
+                }
                 $player->save();
 
                 $this->set_next_win();
