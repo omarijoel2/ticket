@@ -22,3 +22,4 @@ yarn-error.log
 
 # Ignore pasted/generated assets that may contain secrets
 attached_assets/*.txt
+attached_assets/
