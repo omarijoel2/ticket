@@ -66,16 +66,54 @@ class STKRequest implements ShouldQueue
             Log::error('Consumer key or secret is not set.');
         }
         
-        $response   =    $this->sendSTK($bearer,$amount,$paybill,$passKey,$phoneNumber);
-        if (isset($response['errorCode']) && $response['errorCode'] == '404.001.03')
-            {
-                Log::error('Invalid Access Token.');
-                $this->getAccessToken($consumerKey,$consumerSecret);
-                $bearer         =   Cache::get($this->origin . 'access_token');
-                $this->sendSTK($bearer,$amount,$paybill,$passKey,$phoneNumber);
+$tokenKey = $this->origin . 'access_token';
 
-            }
+if (!$bearer) {
+    Log::warning('STK: No cached access token. Fetching new token.', [
+        'origin' => $this->origin,
+    ]);
 
+    Cache::forget($tokenKey);
+
+    $this->getAccessToken($consumerKey, $consumerSecret);
+
+    $bearer = Cache::get($tokenKey);
+}
+
+if (!$bearer) {
+    Log::error('STK: No bearer token available. Aborting STK push.', [
+        'origin' => $this->origin,
+        'consumer_key_present' => !empty($consumerKey),
+        'consumer_secret_present' => !empty($consumerSecret),
+    ]);
+
+    return;
+}
+
+$response = $this->sendSTK($bearer, $amount, $paybill, $passKey, $phoneNumber);
+
+if (isset($response['errorCode']) && $response['errorCode'] == '404.001.03') {
+    Log::warning('STK: Invalid access token. Refreshing token and retrying once.', [
+        'origin' => $this->origin,
+    ]);
+
+    Cache::forget($tokenKey);
+
+    $this->getAccessToken($consumerKey, $consumerSecret);
+
+    $bearer = Cache::get($tokenKey);
+
+    if (!$bearer) {
+        Log::error('STK: Token refresh failed after invalid-token response.', [
+            'origin' => $this->origin,
+        ]);
+
+        return;
+    }
+
+$this->sendSTK($bearer, $amount, $paybill, $passKey, $phoneNumber);
+return;    
+}
     }
 
     public function getAccessToken($consumerKey, $consumerSecret)
@@ -88,7 +126,7 @@ class STKRequest implements ShouldQueue
 
         $response_array = $response->json();
         if (isset($response_array['access_token'])) {
-            Cache::forever($this->origin . 'access_token', "Bearer " . $response_array['access_token']);
+         Cache::put($this->origin . 'access_token', "Bearer " . $response_array['access_token'], now()->addMinutes(50));
         } else {
             Log::error('Failed to obtain access token', ['response' => $response_array]);
         }

@@ -150,7 +150,16 @@ class ApiController extends Controller
 
     public function getAccessToken($consumerKey, $consumerSecret)
     {
-        $url = 'https://api.safaricom.co.ke/oauth/v1/generate?grant_type=client_credentials';
+
+  if (empty($consumerKey) || empty($consumerSecret)) {
+        Log::error('API STK: Consumer key or secret is not set.', [
+            'consumer_key_present' => !empty($consumerKey),
+            'consumer_secret_present' => !empty($consumerSecret),
+        ]);
+
+        return;
+    }       
+ $url = 'https://api.safaricom.co.ke/oauth/v1/generate?grant_type=client_credentials';
         $response = Http::withoutVerifying()
             ->retry(3, 1000)
             ->withBasicAuth($consumerKey, $consumerSecret)
@@ -158,7 +167,7 @@ class ApiController extends Controller
 
         $response_array = $response->json();
         if (isset($response_array['access_token'])) {
-            Cache::forever('access_token', "Bearer " . $response_array['access_token']);
+           Cache::put('access_token', "Bearer " . $response_array['access_token'], now()->addMinutes(50));
         } else {
             Log::error('Failed to obtain access token', ['response' => $response_array]);
         }

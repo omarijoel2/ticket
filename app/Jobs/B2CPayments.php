@@ -164,7 +164,8 @@ class B2CPayments implements ShouldQueue
 
         $response_array = $response->json();
         if (isset($response_array['access_token'])) {
-            Cache::forever('b2c_access_token', "Bearer " . $response_array['access_token']);
+             Cache::put('b2c_access_token', "Bearer " . $response_array['access_token'], now()->addMinutes(50)); 
+
         } else {
             Log::error('Failed to obtain b2c access token', ['response' => $response_array]);
         }
