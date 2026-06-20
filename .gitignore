@@ -19,3 +19,6 @@ yarn-error.log
 /.fleet
 /.idea
 /.vscode
+
+# Ignore pasted/generated assets that may contain secrets
+attached_assets/*.txt
